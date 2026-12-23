@@ -13,10 +13,12 @@
       <h1>DP Naturals</h1>
     </div>
     <p class="tagline">Snap an Indian dish — get nutrition &amp; allergen badges in seconds.</p>
-    <div class="accuracy-banner" title="Headline test top-1 accuracy">
+    {% if advertised_accuracy %}
+    <div class="accuracy-banner" title="Top-1 accuracy on the 400 test images">
       <span class="accuracy-value">{{ advertised_accuracy }}%</span>
-      <span class="accuracy-label">Model Accuracy</span>
+      <span class="accuracy-label">Test accuracy</span>
     </div>
+    {% endif %}
   </header>
 
   <main>
@@ -82,7 +84,7 @@
 
   <footer>
     <span>Local demo · model weights stay on your machine</span>
-    <span class="footer-accuracy">Accuracy <strong>{{ advertised_accuracy }}%</strong></span>
+    {% if advertised_accuracy %}<span class="footer-accuracy">Test accuracy <strong>{{ advertised_accuracy }}%</strong></span>{% endif %}
   </footer>
 
   <script src="{{ url_for('static', filename='script.js') }}"></script>

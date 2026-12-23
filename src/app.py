@@ -1,15 +1,14 @@
 """DP Naturals — local-only Flask web app.
 
 Run:
-    cd dp_naturals
+    cd src
     pip install -r requirements.txt
     python app.py
     # open http://127.0.0.1:5000
 
-Override paths if your model/nutrition files live elsewhere:
-    DP_MODEL_CKPT=/path/to/dinov2_large_best.pt \
-    DP_NUTRITION_DB=/path/to/nutrition_db.json \
-    python app.py
+The model (models/dinov2_large_lora.safetensors) and the nutrition table (data/nutrition/nutrition_db.json) are in
+the repository. The first prediction downloads DINOv2-L (1.2 GB) from Hugging Face. To use other files:
+    DP_MODEL_CKPT=/path/to/model.safetensors DP_NUTRITION_DB=/path/to/nutrition_db.json python app.py
 """
 from __future__ import annotations
 
@@ -19,8 +18,9 @@ import uuid
 from pathlib import Path
 
 from flask import Flask, jsonify, render_template, request, send_from_directory
+from PIL import UnidentifiedImageError
 
-from model_api import get_recognizer
+from model_api import get_recognizer, model_summary
 
 
 APP_DIR = Path(__file__).parent
@@ -49,7 +49,8 @@ def _save_history(entry: dict) -> None:
 
 @app.route("/")
 def index():
-    return render_template("index.html", advertised_accuracy=87)
+    top1 = model_summary().get("test_top1")
+    return render_template("index.html", advertised_accuracy=round(100 * top1, 1) if top1 else None)
 
 
 @app.route("/predict", methods=["POST"])
@@ -70,9 +71,14 @@ def predict():
     try:
         rec = get_recognizer()
         result = rec.predict(path)
+    except UnidentifiedImageError:
+        path.unlink(missing_ok=True)
+        return jsonify({"error": "The file could not be read as an image."}), 400
     except FileNotFoundError as e:
-        return jsonify({"error": str(e)}), 500
+        path.unlink(missing_ok=True)
+        return jsonify({"error": str(e)}), 503
     except Exception as e:
+        path.unlink(missing_ok=True)
         return jsonify({"error": f"Inference failed: {e!r}"}), 500
 
     result["image_url"] = f"/uploads/{fname}"
@@ -115,6 +121,8 @@ def health():
             "img_size": rec.img_size,
             "n_classes": len(rec.classes),
             "val_top1": rec.val_top1,
+            "test_top1": rec.test_top1,
+            "temperature": rec.t_val,
         })
     except Exception as e:
         return jsonify({"ok": False, "error": str(e)}), 500
