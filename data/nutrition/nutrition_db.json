@@ -1,0 +1,2882 @@
+{
+  "adhirasam": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Adhirasam"
+    },
+    "kcal": {
+      "point": 385.0,
+      "low": 350,
+      "high": 420
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 17.5,
+      "low": 15,
+      "high": 20
+    }
+  },
+  "aloo_gobi": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Aloo gobi"
+    },
+    "kcal": {
+      "point": 110.0,
+      "low": 90,
+      "high": 130
+    },
+    "carb": {
+      "point": 12.5,
+      "low": 10,
+      "high": 15
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 6.0,
+      "low": 4,
+      "high": 8
+    }
+  },
+  "aloo_matar": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Aloo matar"
+    },
+    "kcal": {
+      "point": 130.0,
+      "low": 110,
+      "high": 150
+    },
+    "carb": {
+      "point": 15.0,
+      "low": 12,
+      "high": 18
+    },
+    "protein": {
+      "point": 5.0,
+      "low": 4,
+      "high": 6
+    },
+    "fat": {
+      "point": 7.0,
+      "low": 5,
+      "high": 9
+    }
+  },
+  "aloo_methi": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Aloo methi"
+    },
+    "kcal": {
+      "point": 130.0,
+      "low": 110,
+      "high": 150
+    },
+    "carb": {
+      "point": 15.5,
+      "low": 13,
+      "high": 18
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    }
+  },
+  "aloo_shimla_mirch": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Aloo shimla mirch"
+    },
+    "kcal": {
+      "point": 112.5,
+      "low": 95,
+      "high": 130
+    },
+    "carb": {
+      "point": 14.5,
+      "low": 12,
+      "high": 17
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    }
+  },
+  "aloo_tikki": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "yellow"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Aloo tikki"
+    },
+    "kcal": {
+      "point": 245.0,
+      "low": 220,
+      "high": 270
+    },
+    "carb": {
+      "point": 34.0,
+      "low": 30,
+      "high": 38
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 11.0,
+      "low": 9,
+      "high": 13
+    }
+  },
+  "anarsa": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Anarsa"
+    },
+    "kcal": {
+      "point": 415.0,
+      "low": 380,
+      "high": 450
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 5.0,
+      "low": 4,
+      "high": 6
+    },
+    "fat": {
+      "point": 19.0,
+      "low": 16,
+      "high": 22
+    }
+  },
+  "ariselu": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Ariselu"
+    },
+    "kcal": {
+      "point": 410.0,
+      "low": 380,
+      "high": 440
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 16.5,
+      "low": 14,
+      "high": 19
+    }
+  },
+  "bandar_laddu": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Bandar laddu"
+    },
+    "kcal": {
+      "point": 450.0,
+      "low": 420,
+      "high": 480
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 21.0,
+      "low": 18,
+      "high": 24
+    }
+  },
+  "basundi": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Basundi"
+    },
+    "kcal": {
+      "point": 230.0,
+      "low": 200,
+      "high": 260
+    },
+    "carb": {
+      "point": 26.0,
+      "low": 22,
+      "high": 30
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 11.5,
+      "low": 9,
+      "high": 14
+    }
+  },
+  "bhatura": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Bhatura"
+    },
+    "kcal": {
+      "point": 315.0,
+      "low": 290,
+      "high": 340
+    },
+    "carb": {
+      "point": 44.0,
+      "low": 40,
+      "high": 48
+    },
+    "protein": {
+      "point": 8.5,
+      "low": 7,
+      "high": 10
+    },
+    "fat": {
+      "point": 12.0,
+      "low": 10,
+      "high": 14
+    }
+  },
+  "bhindi_masala": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Bhindi masala"
+    },
+    "kcal": {
+      "point": 110.0,
+      "low": 90,
+      "high": 130
+    },
+    "carb": {
+      "point": 10.5,
+      "low": 8,
+      "high": 13
+    },
+    "protein": {
+      "point": 3.0,
+      "low": 2,
+      "high": 4
+    },
+    "fat": {
+      "point": 7.0,
+      "low": 5,
+      "high": 9
+    }
+  },
+  "biryani": {
+    "diet": "non-vegetarian",
+    "course": "main course",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Biryani"
+    },
+    "kcal": {
+      "point": 205.0,
+      "low": 180,
+      "high": 230
+    },
+    "carb": {
+      "point": 30.0,
+      "low": 26,
+      "high": 34
+    },
+    "protein": {
+      "point": 9.5,
+      "low": 7,
+      "high": 12
+    },
+    "fat": {
+      "point": 5.75,
+      "low": 3.5,
+      "high": 8
+    }
+  },
+  "boondi": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Boondi"
+    },
+    "kcal": {
+      "point": 460.0,
+      "low": 430,
+      "high": 490
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 7.5,
+      "low": 6,
+      "high": 9
+    },
+    "fat": {
+      "point": 23.0,
+      "low": 20,
+      "high": 26
+    }
+  },
+  "butter_chicken": {
+    "diet": "non-vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Butter chicken"
+    },
+    "kcal": {
+      "point": 190.0,
+      "low": 160,
+      "high": 220
+    },
+    "carb": {
+      "point": 8.5,
+      "low": 5,
+      "high": 12
+    },
+    "protein": {
+      "point": 16.0,
+      "low": 14,
+      "high": 18
+    },
+    "fat": {
+      "point": 10.0,
+      "low": 8,
+      "high": 12
+    }
+  },
+  "chak_hao_kheer": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Chak Hao Kheer"
+    },
+    "kcal": {
+      "point": 150.0,
+      "low": 130,
+      "high": 170
+    },
+    "carb": {
+      "point": 26.0,
+      "low": 22,
+      "high": 30
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 4.5,
+      "low": 3,
+      "high": 6
+    }
+  },
+  "cham_cham": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Cham cham"
+    },
+    "kcal": {
+      "point": 300.0,
+      "low": 270,
+      "high": 330
+    },
+    "carb": {
+      "point": 45.0,
+      "low": 40,
+      "high": 50
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 10.5,
+      "low": 8,
+      "high": 13
+    }
+  },
+  "chana_masala": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Chana masala"
+    },
+    "kcal": {
+      "point": 160.0,
+      "low": 140,
+      "high": 180
+    },
+    "carb": {
+      "point": 23.0,
+      "low": 20,
+      "high": 26
+    },
+    "protein": {
+      "point": 8.5,
+      "low": 7,
+      "high": 10
+    },
+    "fat": {
+      "point": 4.5,
+      "low": 3,
+      "high": 6
+    }
+  },
+  "chapati": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "West",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Chapati"
+    },
+    "kcal": {
+      "point": 300.0,
+      "low": 280,
+      "high": 320
+    },
+    "carb": {
+      "point": 54.0,
+      "low": 50,
+      "high": 58
+    },
+    "protein": {
+      "point": 9.5,
+      "low": 8,
+      "high": 11
+    },
+    "fat": {
+      "point": 4.5,
+      "low": 3,
+      "high": 6
+    }
+  },
+  "chhena_kheeri": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Chhena kheeri"
+    },
+    "kcal": {
+      "point": 205.0,
+      "low": 180,
+      "high": 230
+    },
+    "carb": {
+      "point": 26.0,
+      "low": 22,
+      "high": 30
+    },
+    "protein": {
+      "point": 7.5,
+      "low": 6,
+      "high": 9
+    },
+    "fat": {
+      "point": 8.0,
+      "low": 6,
+      "high": 10
+    }
+  },
+  "chicken_razala": {
+    "diet": "non-vegetarian",
+    "course": "main course",
+    "region": "East",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Chicken razala"
+    },
+    "kcal": {
+      "point": 195.0,
+      "low": 170,
+      "high": 220
+    },
+    "carb": {
+      "point": 5.5,
+      "low": 3,
+      "high": 8
+    },
+    "protein": {
+      "point": 18.0,
+      "low": 16,
+      "high": 20
+    },
+    "fat": {
+      "point": 12.5,
+      "low": 10,
+      "high": 15
+    }
+  },
+  "chicken_tikka": {
+    "diet": "non-vegetarian",
+    "course": "starter",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Chicken Tikka"
+    },
+    "kcal": {
+      "point": 187.5,
+      "low": 165,
+      "high": 210
+    },
+    "carb": {
+      "point": 2.5,
+      "low": 1,
+      "high": 4
+    },
+    "protein": {
+      "point": 25.0,
+      "low": 22,
+      "high": 28
+    },
+    "fat": {
+      "point": 8.0,
+      "low": 6,
+      "high": 10
+    }
+  },
+  "chicken_tikka_masala": {
+    "diet": "non-vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Chicken Tikka masala"
+    },
+    "kcal": {
+      "point": 202.5,
+      "low": 175,
+      "high": 230
+    },
+    "carb": {
+      "point": 7.5,
+      "low": 5,
+      "high": 10
+    },
+    "protein": {
+      "point": 18.0,
+      "low": 16,
+      "high": 20
+    },
+    "fat": {
+      "point": 12.0,
+      "low": 10,
+      "high": 14
+    }
+  },
+  "chikki": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "red",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Chikki"
+    },
+    "kcal": {
+      "point": 485.0,
+      "low": 450,
+      "high": 520
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 12.0,
+      "low": 10,
+      "high": 14
+    },
+    "fat": {
+      "point": 24.0,
+      "low": 20,
+      "high": 28
+    }
+  },
+  "daal_baati_churma": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "West",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Daal baati churma"
+    },
+    "kcal": {
+      "point": 355.0,
+      "low": 320,
+      "high": 390
+    },
+    "carb": {
+      "point": 45.0,
+      "low": 40,
+      "high": 50
+    },
+    "protein": {
+      "point": 12.0,
+      "low": 10,
+      "high": 14
+    },
+    "fat": {
+      "point": 14.5,
+      "low": 12,
+      "high": 17
+    }
+  },
+  "daal_puri": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Daal puri"
+    },
+    "kcal": {
+      "point": 315.0,
+      "low": 290,
+      "high": 340
+    },
+    "carb": {
+      "point": 44.0,
+      "low": 40,
+      "high": 48
+    },
+    "protein": {
+      "point": 9.5,
+      "low": 8,
+      "high": 11
+    },
+    "fat": {
+      "point": 12.0,
+      "low": 10,
+      "high": 14
+    }
+  },
+  "dal_makhani": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Dal makhani "
+    },
+    "kcal": {
+      "point": 130.0,
+      "low": 115,
+      "high": 145
+    },
+    "carb": {
+      "point": 15.0,
+      "low": 12,
+      "high": 18
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    }
+  },
+  "dal_tadka": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Dal tadka"
+    },
+    "kcal": {
+      "point": 115.0,
+      "low": 100,
+      "high": 130
+    },
+    "carb": {
+      "point": 14.5,
+      "low": 12,
+      "high": 17
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 4.5,
+      "low": 3,
+      "high": 6
+    }
+  },
+  "dharwad_pedha": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Dharwad pedha"
+    },
+    "kcal": {
+      "point": 410.0,
+      "low": 380,
+      "high": 440
+    },
+    "carb": {
+      "point": 50.0,
+      "low": 45,
+      "high": 55
+    },
+    "protein": {
+      "point": 10.0,
+      "low": 8,
+      "high": 12
+    },
+    "fat": {
+      "point": 19.0,
+      "low": 16,
+      "high": 22
+    }
+  },
+  "doodhpak": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Doodhpak"
+    },
+    "kcal": {
+      "point": 185.0,
+      "low": 160,
+      "high": 210
+    },
+    "carb": {
+      "point": 26.0,
+      "low": 22,
+      "high": 30
+    },
+    "protein": {
+      "point": 5.0,
+      "low": 4,
+      "high": 6
+    },
+    "fat": {
+      "point": 7.0,
+      "low": 5,
+      "high": 9
+    }
+  },
+  "double_ka_meetha": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Double ka meetha"
+    },
+    "kcal": {
+      "point": 375.0,
+      "low": 340,
+      "high": 410
+    },
+    "carb": {
+      "point": 50.0,
+      "low": 45,
+      "high": 55
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 17.0,
+      "low": 14,
+      "high": 20
+    }
+  },
+  "dum_aloo": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Dum aloo"
+    },
+    "kcal": {
+      "point": 160.0,
+      "low": 140,
+      "high": 180
+    },
+    "carb": {
+      "point": 19.0,
+      "low": 16,
+      "high": 22
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 9.0,
+      "low": 7,
+      "high": 11
+    }
+  },
+  "gajar_ka_halwa": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Gajar ka halwa"
+    },
+    "kcal": {
+      "point": 290.0,
+      "low": 260,
+      "high": 320
+    },
+    "carb": {
+      "point": 40.0,
+      "low": 35,
+      "high": 45
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 13.5,
+      "low": 11,
+      "high": 16
+    }
+  },
+  "gavvalu": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Gavvalu"
+    },
+    "kcal": {
+      "point": 465.0,
+      "low": 430,
+      "high": 500
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 21.0,
+      "low": 18,
+      "high": 24
+    }
+  },
+  "ghevar": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Ghevar"
+    },
+    "kcal": {
+      "point": 405.0,
+      "low": 370,
+      "high": 440
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 18.0,
+      "low": 15,
+      "high": 21
+    }
+  },
+  "gulab_jamun": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "yellow"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Gulab jamun"
+    },
+    "kcal": {
+      "point": 385.0,
+      "low": 350,
+      "high": 420
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 16.0,
+      "low": 14,
+      "high": 18
+    }
+  },
+  "imarti": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Imarti"
+    },
+    "kcal": {
+      "point": 420.0,
+      "low": 390,
+      "high": 450
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 5.0,
+      "low": 4,
+      "high": 6
+    },
+    "fat": {
+      "point": 17.5,
+      "low": 15,
+      "high": 20
+    }
+  },
+  "jalebi": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Jalebi"
+    },
+    "kcal": {
+      "point": 410.0,
+      "low": 380,
+      "high": 440
+    },
+    "carb": {
+      "point": 65.0,
+      "low": 60,
+      "high": 70
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 14.5,
+      "low": 12,
+      "high": 17
+    }
+  },
+  "kachori": {
+    "diet": "vegetarian",
+    "course": "snack",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Kachori"
+    },
+    "kcal": {
+      "point": 365.0,
+      "low": 330,
+      "high": 400
+    },
+    "carb": {
+      "point": 40.0,
+      "low": 35,
+      "high": 45
+    },
+    "protein": {
+      "point": 7.5,
+      "low": 6,
+      "high": 9
+    },
+    "fat": {
+      "point": 19.0,
+      "low": 16,
+      "high": 22
+    }
+  },
+  "kadai_paneer": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Kadai paneer"
+    },
+    "kcal": {
+      "point": 210.0,
+      "low": 180,
+      "high": 240
+    },
+    "carb": {
+      "point": 10.5,
+      "low": 8,
+      "high": 13
+    },
+    "protein": {
+      "point": 9.5,
+      "low": 8,
+      "high": 11
+    },
+    "fat": {
+      "point": 14.5,
+      "low": 12,
+      "high": 17
+    }
+  },
+  "kadhi_pakoda": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Kadhi pakoda"
+    },
+    "kcal": {
+      "point": 185.0,
+      "low": 160,
+      "high": 210
+    },
+    "carb": {
+      "point": 18.5,
+      "low": 15,
+      "high": 22
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 10.5,
+      "low": 8,
+      "high": 13
+    }
+  },
+  "kajjikaya": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Kajjikaya"
+    },
+    "kcal": {
+      "point": 430.0,
+      "low": 400,
+      "high": 460
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 20.0,
+      "low": 17,
+      "high": 23
+    }
+  },
+  "kakinada_khaja": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Kakinada khaja"
+    },
+    "kcal": {
+      "point": 450.0,
+      "low": 420,
+      "high": 480
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 21.0,
+      "low": 18,
+      "high": 24
+    }
+  },
+  "kalakand": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Kalakand"
+    },
+    "kcal": {
+      "point": 375.0,
+      "low": 340,
+      "high": 410
+    },
+    "carb": {
+      "point": 45.0,
+      "low": 40,
+      "high": 50
+    },
+    "protein": {
+      "point": 9.5,
+      "low": 8,
+      "high": 11
+    },
+    "fat": {
+      "point": 18.0,
+      "low": 15,
+      "high": 21
+    }
+  },
+  "karela_bharta": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Karela bharta"
+    },
+    "kcal": {
+      "point": 95.0,
+      "low": 80,
+      "high": 110
+    },
+    "carb": {
+      "point": 10.0,
+      "low": 8,
+      "high": 12
+    },
+    "protein": {
+      "point": 3.0,
+      "low": 2,
+      "high": 4
+    },
+    "fat": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    }
+  },
+  "kofta": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "yellow"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Kofta"
+    },
+    "kcal": {
+      "point": 270.0,
+      "low": 240,
+      "high": 300
+    },
+    "carb": {
+      "point": 15.0,
+      "low": 12,
+      "high": 18
+    },
+    "protein": {
+      "point": 10.0,
+      "low": 8,
+      "high": 12
+    },
+    "fat": {
+      "point": 19.0,
+      "low": 16,
+      "high": 22
+    }
+  },
+  "kuzhi_paniyaram": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Kuzhi paniyaram"
+    },
+    "kcal": {
+      "point": 205.0,
+      "low": 180,
+      "high": 230
+    },
+    "carb": {
+      "point": 32.0,
+      "low": 28,
+      "high": 36
+    },
+    "protein": {
+      "point": 5.0,
+      "low": 4,
+      "high": 6
+    },
+    "fat": {
+      "point": 7.0,
+      "low": 5,
+      "high": 9
+    }
+  },
+  "lassi": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Lassi"
+    },
+    "kcal": {
+      "point": 110.0,
+      "low": 90,
+      "high": 130
+    },
+    "carb": {
+      "point": 13.0,
+      "low": 10,
+      "high": 16
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 4.5,
+      "low": 3,
+      "high": 6
+    }
+  },
+  "ledikeni": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "yellow"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Ledikeni"
+    },
+    "kcal": {
+      "point": 350.0,
+      "low": 320,
+      "high": 380
+    },
+    "carb": {
+      "point": 50.0,
+      "low": 45,
+      "high": 55
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 14.5,
+      "low": 12,
+      "high": 17
+    }
+  },
+  "litti_chokha": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Litti chokha"
+    },
+    "kcal": {
+      "point": 250.0,
+      "low": 220,
+      "high": 280
+    },
+    "carb": {
+      "point": 35.0,
+      "low": 30,
+      "high": 40
+    },
+    "protein": {
+      "point": 10.0,
+      "low": 8,
+      "high": 12
+    },
+    "fat": {
+      "point": 10.5,
+      "low": 8,
+      "high": 13
+    }
+  },
+  "lyangcha": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "yellow"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Lyangcha"
+    },
+    "kcal": {
+      "point": 375.0,
+      "low": 340,
+      "high": 410
+    },
+    "carb": {
+      "point": 50.0,
+      "low": 45,
+      "high": 55
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 17.0,
+      "low": 14,
+      "high": 20
+    }
+  },
+  "maach_jhol": {
+    "diet": "non-vegetarian",
+    "course": "main course",
+    "region": "North East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Maach Jhol"
+    },
+    "kcal": {
+      "point": 130.0,
+      "low": 110,
+      "high": 150
+    },
+    "carb": {
+      "point": 5.5,
+      "low": 3,
+      "high": 8
+    },
+    "protein": {
+      "point": 17.5,
+      "low": 15,
+      "high": 20
+    },
+    "fat": {
+      "point": 5.0,
+      "low": 3,
+      "high": 7
+    }
+  },
+  "makki_di_roti_sarson_da_saag": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "yellow"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Makki di roti sarson da saag"
+    },
+    "kcal": {
+      "point": 250.0,
+      "low": 220,
+      "high": 280
+    },
+    "carb": {
+      "point": 33.0,
+      "low": 28,
+      "high": 38
+    },
+    "protein": {
+      "point": 7.5,
+      "low": 6,
+      "high": 9
+    },
+    "fat": {
+      "point": 11.5,
+      "low": 9,
+      "high": 14
+    }
+  },
+  "malapua": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Malapua"
+    },
+    "kcal": {
+      "point": 385.0,
+      "low": 350,
+      "high": 420
+    },
+    "carb": {
+      "point": 50.0,
+      "low": 45,
+      "high": 55
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 18.0,
+      "low": 15,
+      "high": 21
+    }
+  },
+  "misi_roti": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Misi roti"
+    },
+    "kcal": {
+      "point": 315.0,
+      "low": 290,
+      "high": 340
+    },
+    "carb": {
+      "point": 50.0,
+      "low": 45,
+      "high": 55
+    },
+    "protein": {
+      "point": 9.5,
+      "low": 8,
+      "high": 11
+    },
+    "fat": {
+      "point": 8.0,
+      "low": 6,
+      "high": 10
+    }
+  },
+  "misti_doi": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Misti doi"
+    },
+    "kcal": {
+      "point": 205.0,
+      "low": 180,
+      "high": 230
+    },
+    "carb": {
+      "point": 29.0,
+      "low": 25,
+      "high": 33
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 7.0,
+      "low": 5,
+      "high": 9
+    }
+  },
+  "modak": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Modak"
+    },
+    "kcal": {
+      "point": 290.0,
+      "low": 260,
+      "high": 320
+    },
+    "carb": {
+      "point": 45.0,
+      "low": 40,
+      "high": 50
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 11.5,
+      "low": 9,
+      "high": 14
+    }
+  },
+  "mysore_pak": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Mysore pak"
+    },
+    "kcal": {
+      "point": 525.0,
+      "low": 490,
+      "high": 560
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 29.0,
+      "low": 25,
+      "high": 33
+    }
+  },
+  "naan": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Naan"
+    },
+    "kcal": {
+      "point": 315.0,
+      "low": 290,
+      "high": 340
+    },
+    "carb": {
+      "point": 54.0,
+      "low": 50,
+      "high": 58
+    },
+    "protein": {
+      "point": 9.5,
+      "low": 8,
+      "high": 11
+    },
+    "fat": {
+      "point": 7.0,
+      "low": 5,
+      "high": 9
+    }
+  },
+  "navrattan_korma": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Navrattan korma"
+    },
+    "kcal": {
+      "point": 210.0,
+      "low": 180,
+      "high": 240
+    },
+    "carb": {
+      "point": 15.0,
+      "low": 12,
+      "high": 18
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 13.5,
+      "low": 11,
+      "high": 16
+    }
+  },
+  "palak_paneer": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Palak paneer"
+    },
+    "kcal": {
+      "point": 150.0,
+      "low": 130,
+      "high": 170
+    },
+    "carb": {
+      "point": 7.5,
+      "low": 5,
+      "high": 10
+    },
+    "protein": {
+      "point": 7.5,
+      "low": 6,
+      "high": 9
+    },
+    "fat": {
+      "point": 10.0,
+      "low": 8,
+      "high": 12
+    }
+  },
+  "paneer_butter_masala": {
+    "diet": "vegetarian",
+    "course": "main course",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Paneer butter masala"
+    },
+    "kcal": {
+      "point": 230.0,
+      "low": 200,
+      "high": 260
+    },
+    "carb": {
+      "point": 11.0,
+      "low": 8,
+      "high": 14
+    },
+    "protein": {
+      "point": 9.5,
+      "low": 8,
+      "high": 11
+    },
+    "fat": {
+      "point": 16.5,
+      "low": 14,
+      "high": 19
+    }
+  },
+  "phirni": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Phirni"
+    },
+    "kcal": {
+      "point": 205.0,
+      "low": 180,
+      "high": 230
+    },
+    "carb": {
+      "point": 32.0,
+      "low": 28,
+      "high": 36
+    },
+    "protein": {
+      "point": 5.0,
+      "low": 4,
+      "high": 6
+    },
+    "fat": {
+      "point": 7.0,
+      "low": 5,
+      "high": 9
+    }
+  },
+  "pithe": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Pithe"
+    },
+    "kcal": {
+      "point": 310.0,
+      "low": 280,
+      "high": 340
+    },
+    "carb": {
+      "point": 45.0,
+      "low": 40,
+      "high": 50
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 12.5,
+      "low": 10,
+      "high": 15
+    }
+  },
+  "poha": {
+    "diet": "vegetarian",
+    "course": "snack",
+    "region": "West",
+    "allergens": {
+      "peanuts": "red",
+      "dairy": "green",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Poha"
+    },
+    "kcal": {
+      "point": 155.0,
+      "low": 130,
+      "high": 180
+    },
+    "carb": {
+      "point": 26.0,
+      "low": 22,
+      "high": 30
+    },
+    "protein": {
+      "point": 3.0,
+      "low": 2,
+      "high": 4
+    },
+    "fat": {
+      "point": 4.5,
+      "low": 3,
+      "high": 6
+    }
+  },
+  "poornalu": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Poornalu"
+    },
+    "kcal": {
+      "point": 415.0,
+      "low": 380,
+      "high": 450
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 19.0,
+      "low": 16,
+      "high": 22
+    }
+  },
+  "pootharekulu": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Pootharekulu"
+    },
+    "kcal": {
+      "point": 415.0,
+      "low": 380,
+      "high": 450
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 17.0,
+      "low": 14,
+      "high": 20
+    }
+  },
+  "qubani_ka_meetha": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Qubani ka meetha"
+    },
+    "kcal": {
+      "point": 230.0,
+      "low": 200,
+      "high": 260
+    },
+    "carb": {
+      "point": 45.0,
+      "low": 40,
+      "high": 50
+    },
+    "protein": {
+      "point": 3.0,
+      "low": 2,
+      "high": 4
+    },
+    "fat": {
+      "point": 5.0,
+      "low": 3,
+      "high": 7
+    }
+  },
+  "rabri": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Rabri"
+    },
+    "kcal": {
+      "point": 270.0,
+      "low": 240,
+      "high": 300
+    },
+    "carb": {
+      "point": 33.0,
+      "low": 28,
+      "high": 38
+    },
+    "protein": {
+      "point": 8.5,
+      "low": 7,
+      "high": 10
+    },
+    "fat": {
+      "point": 12.5,
+      "low": 10,
+      "high": 15
+    }
+  },
+  "ras_malai": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Ras malai"
+    },
+    "kcal": {
+      "point": 240.0,
+      "low": 210,
+      "high": 270
+    },
+    "carb": {
+      "point": 33.0,
+      "low": 28,
+      "high": 38
+    },
+    "protein": {
+      "point": 7.5,
+      "low": 6,
+      "high": 9
+    },
+    "fat": {
+      "point": 10.5,
+      "low": 8,
+      "high": 13
+    }
+  },
+  "rasgulla": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Rasgulla"
+    },
+    "kcal": {
+      "point": 205.0,
+      "low": 180,
+      "high": 230
+    },
+    "carb": {
+      "point": 40.0,
+      "low": 35,
+      "high": 45
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 2.5,
+      "low": 1,
+      "high": 4
+    }
+  },
+  "sandesh": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "East",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Sandesh"
+    },
+    "kcal": {
+      "point": 280.0,
+      "low": 250,
+      "high": 310
+    },
+    "carb": {
+      "point": 35.0,
+      "low": 30,
+      "high": 40
+    },
+    "protein": {
+      "point": 10.0,
+      "low": 8,
+      "high": 12
+    },
+    "fat": {
+      "point": 11.5,
+      "low": 9,
+      "high": 14
+    }
+  },
+  "shankarpali": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Shankarpali"
+    },
+    "kcal": {
+      "point": 485.0,
+      "low": 450,
+      "high": 520
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 7.5,
+      "low": 6,
+      "high": 9
+    },
+    "fat": {
+      "point": 23.5,
+      "low": 20,
+      "high": 27
+    }
+  },
+  "sheer_korma": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Sheer korma"
+    },
+    "kcal": {
+      "point": 270.0,
+      "low": 240,
+      "high": 300
+    },
+    "carb": {
+      "point": 35.0,
+      "low": 30,
+      "high": 40
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 12.5,
+      "low": 10,
+      "high": 15
+    }
+  },
+  "sheera": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Sheera"
+    },
+    "kcal": {
+      "point": 355.0,
+      "low": 320,
+      "high": 390
+    },
+    "carb": {
+      "point": 45.0,
+      "low": 40,
+      "high": 50
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 16.0,
+      "low": 13,
+      "high": 19
+    }
+  },
+  "shrikhand": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Shrikhand"
+    },
+    "kcal": {
+      "point": 290.0,
+      "low": 260,
+      "high": 320
+    },
+    "carb": {
+      "point": 40.0,
+      "low": 35,
+      "high": 45
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 11.5,
+      "low": 9,
+      "high": 14
+    }
+  },
+  "sohan_halwa": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "North",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Sohan halwa"
+    },
+    "kcal": {
+      "point": 475.0,
+      "low": 440,
+      "high": 510
+    },
+    "carb": {
+      "point": 55.0,
+      "low": 50,
+      "high": 60
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 26.0,
+      "low": 22,
+      "high": 30
+    }
+  },
+  "sohan_papdi": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "red",
+      "gluten": "yellow"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Sohan papdi"
+    },
+    "kcal": {
+      "point": 485.0,
+      "low": 450,
+      "high": 520
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 6.5,
+      "low": 5,
+      "high": 8
+    },
+    "fat": {
+      "point": 23.5,
+      "low": 20,
+      "high": 27
+    }
+  },
+  "sutar_feni": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "West",
+    "allergens": {
+      "peanuts": "yellow",
+      "dairy": "red",
+      "gluten": "red"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Sutar feni"
+    },
+    "kcal": {
+      "point": 475.0,
+      "low": 440,
+      "high": 510
+    },
+    "carb": {
+      "point": 60.0,
+      "low": 55,
+      "high": 65
+    },
+    "protein": {
+      "point": 5.5,
+      "low": 4,
+      "high": 7
+    },
+    "fat": {
+      "point": 23.5,
+      "low": 20,
+      "high": 27
+    }
+  },
+  "unni_appam": {
+    "diet": "vegetarian",
+    "course": "dessert",
+    "region": "South",
+    "allergens": {
+      "peanuts": "green",
+      "dairy": "yellow",
+      "gluten": "green"
+    },
+    "provenance": {
+      "nutrition_source": "IFCT-2017-est",
+      "match_method": "hardcoded",
+      "allergen_source": "hardcoded",
+      "labels_from": "Indian Food 101: Unni Appam"
+    },
+    "kcal": {
+      "point": 290.0,
+      "low": 260,
+      "high": 320
+    },
+    "carb": {
+      "point": 43.0,
+      "low": 38,
+      "high": 48
+    },
+    "protein": {
+      "point": 4.0,
+      "low": 3,
+      "high": 5
+    },
+    "fat": {
+      "point": 12.5,
+      "low": 10,
+      "high": 15
+    }
+  }
+}
