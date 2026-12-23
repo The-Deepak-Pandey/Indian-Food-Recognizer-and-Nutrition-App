@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Written by the web app while it runs
+src/uploads/
+src/history.json
+
+# Large or downloaded files
+data/raw/
+data/processed/
+hf_cache/
+tmp/
+runs/
+models/*.pt
