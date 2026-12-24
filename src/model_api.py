@@ -1,112 +1,51 @@
-"""Model integration layer for DP Naturals.
+"""Inference for the web app: the dish classifier plus the nutrition and allergen table.
 
-Loads the DINOv2-L LoRA multi-task checkpoint trained in dp_final.ipynb and
-exposes a single `predict(image)` entry point that returns the top-k dish
-predictions, nutrition lookup, and allergen badge codes for the UI.
-
-Paths default to the assignment3 project root (sibling to this dp_naturals
-folder); override via env vars if needed:
-    DP_MODEL_CKPT       path to the .pt checkpoint
-    DP_NUTRITION_DB     path to nutrition_db.json
-    DP_DEVICE           'cuda', 'cuda:0', 'cpu', ...      (default: auto)
-    DP_T_VAL            temperature for softmax           (default: 1.0)
-    DP_OOD_THRESHOLD    MSP threshold for OOD flag        (default: 0.30)
+Settings, all optional, as environment variables:
+    DP_MODEL_CKPT       the model: the 12 MB .safetensors file written by train.py (default
+                        models/dinov2_large_lora.safetensors), or a full .pt checkpoint from dp_final.ipynb
+    DP_NUTRITION_DB     the nutrition table (default data/nutrition/nutrition_db.json)
+    DP_DEVICE           'cuda', 'cuda:0', 'cpu', ... (default: a GPU with 3 GB free, otherwise the CPU)
+    DP_T_VAL            softmax temperature (default: the one fitted on the validation images and saved with the model)
+    DP_OOD_THRESHOLD    below this top probability the photo is reported as possibly not Indian food (default 0.30)
 """
 from __future__ import annotations
 
 import io
 import json
 import os
+import threading
 from pathlib import Path
 from typing import Any
 
 import torch
-import torch.nn as nn
 import torch.nn.functional as F
 from PIL import Image
 from torchvision import transforms
 
+from food_model import load_model, read_info
 
-# Project root = parent of this dp_naturals/ folder.
-_PROJECT_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_CKPT = str(_PROJECT_ROOT / "models" / "dinov2_large_best.pt")
-DEFAULT_NUTRITION = str(_PROJECT_ROOT / "data" / "nutrition" / "nutrition_db.json")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_CKPT = PROJECT_ROOT / "models" / "dinov2_large_lora.safetensors"
+DEFAULT_NUTRITION = PROJECT_ROOT / "data" / "nutrition" / "nutrition_db.json"
 
 IMAGENET_MEAN = [0.485, 0.456, 0.406]
 IMAGENET_STD = [0.229, 0.224, 0.225]
 
 
-class AttentivePool(nn.Module):
-    def __init__(self, dim: int, heads: int = 8):
-        super().__init__()
-        self.q = nn.Parameter(torch.randn(1, 1, dim) * 0.02)
-        self.attn = nn.MultiheadAttention(dim, num_heads=heads, batch_first=True)
-        self.norm = nn.LayerNorm(dim)
-
-    def forward(self, tokens: torch.Tensor) -> torch.Tensor:
-        q = self.q.expand(tokens.size(0), -1, -1)
-        out, _ = self.attn(q, tokens, tokens)
-        return self.norm(out.squeeze(1))
+def checkpoint_path() -> Path:
+    return Path(os.environ.get("DP_MODEL_CKPT", DEFAULT_CKPT))
 
 
-class MultiTaskHead(nn.Module):
-    def __init__(self, dim: int, n_dish: int, n_diet: int = 3, n_course: int = 4, dropout: float = 0.2):
-        super().__init__()
-        self.drop = nn.Dropout(dropout)
-        self.dish = nn.Linear(dim, n_dish)
-        self.diet = nn.Linear(dim, n_diet)
-        self.course = nn.Linear(dim, n_course)
-
-    def forward(self, feat: torch.Tensor):
-        feat = self.drop(feat)
-        return self.dish(feat), self.diet(feat), self.course(feat)
+def model_summary() -> dict[str, Any]:
+    """The model file's saved information (accuracy and so on) without loading the model; {} if unavailable."""
+    path = checkpoint_path()
+    try:
+        return read_info(path) if path.suffix == ".safetensors" and path.exists() else {}
+    except Exception:
+        return {}
 
 
-class FoodModel(nn.Module):
-    """Same arch as dp_final.ipynb cell 7, restricted to the DINOv2 backbones used at inference."""
-
-    def __init__(self, backbone_name: str, n_dish: int, lora_r: int = 16):
-        super().__init__()
-        self.backbone_name = backbone_name
-        if backbone_name in ("dinov2_large", "dinov2_base"):
-            from transformers import AutoConfig, AutoModel
-            from peft import LoraConfig, get_peft_model
-
-            hf_id = {"dinov2_large": "facebook/dinov2-large", "dinov2_base": "facebook/dinov2-base"}[backbone_name]
-            # Build architecture from config only (no 1.2 GB weight download).
-            # The checkpoint we load later contains all backbone + LoRA weights.
-            config = AutoConfig.from_pretrained(hf_id)
-            base = AutoModel.from_config(config)
-            for p in base.parameters():
-                p.requires_grad = False
-            cfg = LoraConfig(r=lora_r, lora_alpha=2 * lora_r, lora_dropout=0.05,
-                             target_modules=["query", "value"], bias="none")
-            self.backbone = get_peft_model(base, cfg)
-            dim = 1024 if backbone_name == "dinov2_large" else 768
-            self.pool = AttentivePool(dim)
-        else:
-            import timm
-            timm_id = {
-                "efficientnet_b3": "efficientnet_b3",
-                "convnextv2_base": "convnextv2_base.fcmae_ft_in22k_in1k_384",
-                "convnextv2_small": "convnextv2_small.fcmae_ft_in22k_in1k",
-            }[backbone_name]
-            self.backbone = timm.create_model(timm_id, pretrained=True, num_classes=0, global_pool="avg")
-            dim = self.backbone.num_features
-            self.pool = nn.Identity()
-        self.head = MultiTaskHead(dim, n_dish)
-
-    def forward(self, x: torch.Tensor):
-        if self.backbone_name.startswith("dinov2"):
-            out = self.backbone(pixel_values=x)
-            tokens = out.last_hidden_state[:, 1:, :]
-            feat = self.pool(tokens)
-        else:
-            feat = self.backbone(x)
-        return self.head(feat)
-
-
-def _build_eval_transform(img_size: int):
+def _eval_transform(img_size: int):
     return transforms.Compose([
         transforms.Resize(int(img_size * 1.14)),
         transforms.CenterCrop(img_size),
@@ -120,53 +59,37 @@ def _pretty_class(name: str) -> str:
 
 
 class DishRecognizer:
-    """Wraps the trained model + nutrition DB. Construct once, call predict() per request."""
+    """Wraps the trained model and the nutrition table. Construct once, call predict() per request."""
 
-    def __init__(
-        self,
-        ckpt_path: str | None = None,
-        nutrition_path: str | None = None,
-        device: str | None = None,
-        t_val: float | None = None,
-        ood_threshold: float | None = None,
-    ):
-        self.ckpt_path = Path(ckpt_path or os.environ.get("DP_MODEL_CKPT", DEFAULT_CKPT))
+    def __init__(self, ckpt_path: str | Path | None = None, nutrition_path: str | Path | None = None,
+                 device: str | None = None, t_val: float | None = None, ood_threshold: float | None = None,
+                 model: torch.nn.Module | None = None, info: dict[str, Any] | None = None):
+        self.ckpt_path = Path(ckpt_path) if ckpt_path else checkpoint_path()
         self.nutrition_path = Path(nutrition_path or os.environ.get("DP_NUTRITION_DB", DEFAULT_NUTRITION))
         self.device = device or os.environ.get("DP_DEVICE") or self._pick_device()
-        self.t_val = float(t_val if t_val is not None else os.environ.get("DP_T_VAL", 1.0))
-        self.ood_threshold = float(ood_threshold if ood_threshold is not None else os.environ.get("DP_OOD_THRESHOLD", 0.30))
-
-        if not self.ckpt_path.exists():
-            raise FileNotFoundError(
-                f"Model checkpoint not found at {self.ckpt_path}. "
-                "Set DP_MODEL_CKPT to the trained .pt file from dp_final.ipynb."
-            )
+        self.ood_threshold = float(ood_threshold if ood_threshold is not None
+                                   else os.environ.get("DP_OOD_THRESHOLD", 0.30))
         if not self.nutrition_path.exists():
-            raise FileNotFoundError(
-                f"Nutrition DB not found at {self.nutrition_path}. "
-                "Set DP_NUTRITION_DB to nutrition_db.json from dp_final.ipynb."
-            )
-
-        ckpt = torch.load(self.ckpt_path, map_location=self.device)
-        self.classes: list[str] = ckpt["classes"]
-        self.backbone: str = ckpt.get("backbone", "dinov2_large")
-        self.img_size: int = int(ckpt.get("img_size", 518))
-        self.val_top1: float = float(ckpt.get("val_top1", 0.0))
-
-        self.model = FoodModel(self.backbone, n_dish=len(self.classes)).to(self.device)
-        self.model.load_state_dict(ckpt["model"])
-        self.model.eval()
-
-        self.transform = _build_eval_transform(self.img_size)
-        self.nutrition_db: dict[str, dict[str, Any]] = json.loads(self.nutrition_path.read_text())
+            raise FileNotFoundError(f"Nutrition table not found at {self.nutrition_path}. "
+                                    "Run scripts/build_nutrition_db.py or set DP_NUTRITION_DB.")
+        if model is None:  # `model` and `info` let tests pass in a small model
+            if not self.ckpt_path.exists():
+                raise FileNotFoundError(f"Model not found at {self.ckpt_path}. Set DP_MODEL_CKPT to a file written "
+                                        "by src/train.py or to a checkpoint saved by dp_final.ipynb.")
+            model, info = load_model(self.ckpt_path, self.device)
+        self.model, self.info = model.to(self.device).eval(), dict(info or {})
+        self.classes: list[str] = self.info["classes"]
+        self.backbone: str = self.info.get("backbone", "dinov2_large")
+        self.img_size: int = int(self.info.get("img_size", 518))
+        self.val_top1: float = float(self.info.get("val_top1", 0.0))
+        self.test_top1: float | None = self.info.get("test_top1")
+        self.t_val = float(t_val if t_val is not None else os.environ.get("DP_T_VAL", self.info.get("temperature", 1.0)))
+        self.transform = _eval_transform(self.img_size)
+        self.nutrition_db: dict[str, dict[str, Any]] = json.loads(self.nutrition_path.read_text(encoding="utf-8"))
 
     @staticmethod
     def _pick_device(min_free_gb: float = 3.0) -> str:
-        """Pick a CUDA device that has at least `min_free_gb` free, else CPU.
-
-        DINOv2-L at 518² needs ~3 GB just for inference, so a fragmented or
-        shared GPU (e.g. one that's also hosting a Jupyter kernel) would OOM.
-        """
+        """A GPU with at least `min_free_gb` free, else the CPU. DINOv2-L at 518 px needs about 3 GB."""
         if not torch.cuda.is_available():
             return "cpu"
         for i in range(torch.cuda.device_count()):
@@ -178,8 +101,18 @@ class DishRecognizer:
                 continue
         return "cpu"
 
+    def _autocast(self):
+        if not self.device.startswith("cuda"):
+            return torch.autocast("cpu", enabled=False)
+        dtype = torch.bfloat16 if torch.cuda.is_bf16_supported(including_emulation=False) else torch.float16
+        return torch.autocast("cuda", dtype=dtype)
+
     @torch.no_grad()
     def predict(self, image: Image.Image | bytes | str | Path, k: int = 5) -> dict[str, Any]:
+        """Top-k dishes with calibrated probabilities, plus nutrition and allergens for the top one.
+
+        Raises PIL.UnidentifiedImageError if the file is not an image.
+        """
         if isinstance(image, (bytes, bytearray)):
             img = Image.open(io.BytesIO(image)).convert("RGB")
         elif isinstance(image, (str, Path)):
@@ -190,98 +123,57 @@ class DishRecognizer:
             raise TypeError(f"Unsupported image type: {type(image)!r}")
 
         x = self.transform(img).unsqueeze(0).to(self.device)
-        use_amp = self.device.startswith("cuda")
-        if use_amp:
-            with torch.autocast(device_type="cuda", dtype=torch.bfloat16):
-                logits, _, _ = self.model(x)
-        else:
+        with self._autocast():
             logits, _, _ = self.model(x)
-        probs = F.softmax(logits.float() / self.t_val, dim=1)[0].cpu().numpy()
-
-        top_idx = probs.argsort()[::-1][:k]
-        top = [
-            {
-                "class": self.classes[int(i)],
-                "label": _pretty_class(self.classes[int(i)]),
-                "confidence": float(probs[int(i)]),
-            }
-            for i in top_idx
-        ]
-        msp = float(probs.max())
-        is_ood = msp < self.ood_threshold
-
-        result: dict[str, Any] = {
-            "predictions": top,
-            "top": top[0],
-            "msp": msp,
-            "is_ood": is_ood,
-            "model_val_top1": self.val_top1,
-        }
-
-        if is_ood:
-            result["message"] = "Low confidence — image may not be Indian food."
-            result["nutrition"] = None
-            result["allergens"] = None
+        probs = F.softmax(logits.float() / self.t_val, dim=1)[0].cpu()
+        top_p, top_i = probs.topk(min(k, len(self.classes)))
+        top = [{"class": self.classes[i], "label": _pretty_class(self.classes[i]), "confidence": float(p)}
+               for p, i in zip(top_p.tolist(), top_i.tolist())]
+        msp = top[0]["confidence"]
+        result: dict[str, Any] = {"predictions": top, "top": top[0], "msp": msp, "is_ood": msp < self.ood_threshold,
+                                  "model_val_top1": self.val_top1, "temperature": self.t_val}
+        if result["is_ood"]:
+            result.update(message="Low confidence: the photo may not be one of the 80 Indian dishes.",
+                          nutrition=None, allergens=None)
             return result
 
-        top_class = top[0]["class"]
-        nutri = self.nutrition_db.get(top_class, {}) or {}
-        result["nutrition"] = self._format_nutrition(nutri)
-        result["allergens"] = self._format_allergens(nutri.get("allergens") or {})
-        result["meta"] = {
-            "diet": nutri.get("diet", "unknown"),
-            "course": nutri.get("course", "unknown"),
-            "region": nutri.get("region", "India"),
-            "provenance": nutri.get("provenance", {}),
-        }
+        entry = self.nutrition_db.get(top[0]["class"]) or {}
+        result["nutrition"] = self._format_nutrition(entry)
+        result["allergens"] = self._format_allergens(entry.get("allergens") or {})
+        result["meta"] = {"diet": entry.get("diet", "unknown"), "course": entry.get("course", "unknown"),
+                          "region": entry.get("region", "unknown"), "provenance": entry.get("provenance", {})}
         return result
 
     @staticmethod
     def _format_nutrition(entry: dict[str, Any]) -> dict[str, Any]:
-        keys = [("kcal", "Calories", "kcal"), ("carb", "Carbs", "g"),
-                ("protein", "Protein", "g"), ("fat", "Fat", "g")]
+        keys = [("kcal", "Calories", "kcal"), ("carb", "Carbs", "g"), ("protein", "Protein", "g"), ("fat", "Fat", "g")]
         out: dict[str, Any] = {}
         for key, label, unit in keys:
             v = entry.get(key)
-            if not isinstance(v, dict):
-                continue
-            out[key] = {
-                "label": label,
-                "unit": unit,
-                "point": round(float(v.get("point", 0)), 1),
-                "low": round(float(v.get("low", 0)), 1),
-                "high": round(float(v.get("high", 0)), 1),
-            }
+            if isinstance(v, dict):
+                out[key] = {"label": label, "unit": unit, "point": round(float(v.get("point", 0)), 1),
+                            "low": round(float(v.get("low", 0)), 1), "high": round(float(v.get("high", 0)), 1)}
         return out
 
     @staticmethod
     def _format_allergens(entry: dict[str, Any]) -> list[dict[str, str]]:
-        order = [("peanuts", "Peanuts"), ("dairy", "Dairy"), ("gluten", "Gluten")]
-        legend = {
-            "red": "Contains allergen (high risk)",
-            "yellow": "May contain / uncertain",
-            "green": "Safe / not present",
-        }
-        out: list[dict[str, str]] = []
-        for key, label in order:
-            code = entry.get(key)
-            if code not in ("red", "yellow", "green"):
-                code = "unknown"
-            out.append({
-                "key": key,
-                "label": label,
-                "code": code,
-                "description": legend.get(code, "Unknown"),
-            })
+        legend = {"red": "Contains allergen (high risk)", "yellow": "May contain / uncertain",
+                  "green": "Safe / not present"}
+        out = []
+        for key, label in [("peanuts", "Peanuts"), ("dairy", "Dairy"), ("gluten", "Gluten")]:
+            code = entry.get(key) if entry.get(key) in legend else "unknown"
+            out.append({"key": key, "label": label, "code": code, "description": legend.get(code, "Unknown")})
         return out
 
 
 _singleton: DishRecognizer | None = None
+_lock = threading.Lock()
 
 
 def get_recognizer() -> DishRecognizer:
-    """Lazily build a process-wide recognizer so the model is loaded once."""
+    """Builds the recognizer once per process; Flask serves requests on several threads."""
     global _singleton
-    if _singleton is None:
-        _singleton = DishRecognizer()
+    with _lock:
+        if _singleton is None:
+            _singleton = DishRecognizer()
     return _singleton
