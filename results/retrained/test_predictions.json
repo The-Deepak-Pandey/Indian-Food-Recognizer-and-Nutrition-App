@@ -1,0 +1,4802 @@
+[
+{
+"image": "adhirasam/1a9346fd1e.jpg",
+"true": "adhirasam",
+"top5": [
+"ariselu",
+"adhirasam",
+"malapua",
+"shankarpali",
+"makki_di_roti_sarson_da_saag"
+],
+"confidence": 0.7750791311264038
+},
+{
+"image": "adhirasam/1fe5414330.jpg",
+"true": "adhirasam",
+"top5": [
+"adhirasam",
+"ariselu",
+"imarti",
+"unni_appam",
+"chicken_tikka_masala"
+],
+"confidence": 0.9274550080299377
+},
+{
+"image": "adhirasam/02f2e49039.jpg",
+"true": "adhirasam",
+"top5": [
+"ariselu",
+"adhirasam",
+"phirni",
+"chicken_tikka",
+"jalebi"
+],
+"confidence": 0.5183789134025574
+},
+{
+"image": "adhirasam/0e84c2b7fd.jpg",
+"true": "adhirasam",
+"top5": [
+"adhirasam",
+"ariselu",
+"kachori",
+"malapua",
+"unni_appam"
+],
+"confidence": 0.8154937028884888
+},
+{
+"image": "adhirasam/7dd072e690.jpg",
+"true": "adhirasam",
+"top5": [
+"adhirasam",
+"ariselu",
+"malapua",
+"phirni",
+"ras_malai"
+],
+"confidence": 0.8751154541969299
+},
+{
+"image": "aloo_gobi/1a4970a193.jpg",
+"true": "aloo_gobi",
+"top5": [
+"aloo_gobi",
+"navrattan_korma",
+"aloo_methi",
+"jalebi",
+"daal_baati_churma"
+],
+"confidence": 0.9750745296478271
+},
+{
+"image": "aloo_gobi/1ce969aa3b.jpg",
+"true": "aloo_gobi",
+"top5": [
+"aloo_gobi",
+"naan",
+"basundi",
+"gulab_jamun",
+"chicken_tikka_masala"
+],
+"confidence": 0.943479061126709
+},
+{
+"image": "aloo_gobi/04f6621f19.jpg",
+"true": "aloo_gobi",
+"top5": [
+"navrattan_korma",
+"aloo_gobi",
+"kadai_paneer",
+"aloo_shimla_mirch",
+"aloo_matar"
+],
+"confidence": 0.555010974407196
+},
+{
+"image": "aloo_gobi/0b8b93a61c.jpg",
+"true": "aloo_gobi",
+"top5": [
+"aloo_gobi",
+"dal_makhani",
+"chicken_tikka_masala",
+"kajjikaya",
+"aloo_tikki"
+],
+"confidence": 0.9769089818000793
+},
+{
+"image": "aloo_gobi/6f21bcc3db.jpg",
+"true": "aloo_gobi",
+"top5": [
+"aloo_gobi",
+"basundi",
+"gajar_ka_halwa",
+"pootharekulu",
+"imarti"
+],
+"confidence": 0.9657236933708191
+},
+{
+"image": "aloo_matar/3b6982147e.jpg",
+"true": "aloo_matar",
+"top5": [
+"aloo_matar",
+"navrattan_korma",
+"maach_jhol",
+"dum_aloo",
+"pithe"
+],
+"confidence": 0.9962449669837952
+},
+{
+"image": "aloo_matar/41cd12677f.jpg",
+"true": "aloo_matar",
+"top5": [
+"aloo_matar",
+"chana_masala",
+"kadai_paneer",
+"dum_aloo",
+"navrattan_korma"
+],
+"confidence": 0.9263226985931396
+},
+{
+"image": "aloo_matar/06b47185d9.jpg",
+"true": "aloo_matar",
+"top5": [
+"aloo_matar",
+"paneer_butter_masala",
+"kadai_paneer",
+"chicken_tikka_masala",
+"dum_aloo"
+],
+"confidence": 0.9883241653442383
+},
+{
+"image": "aloo_matar/1a63aeb2fd.jpg",
+"true": "aloo_matar",
+"top5": [
+"aloo_matar",
+"navrattan_korma",
+"dal_tadka",
+"chicken_tikka_masala",
+"dal_makhani"
+],
+"confidence": 0.9893361330032349
+},
+{
+"image": "aloo_matar/7a6ee0d943.jpg",
+"true": "aloo_matar",
+"top5": [
+"aloo_matar",
+"navrattan_korma",
+"dal_tadka",
+"paneer_butter_masala",
+"kadai_paneer"
+],
+"confidence": 0.9128016829490662
+},
+{
+"image": "aloo_methi/2a32f33e72.jpg",
+"true": "aloo_methi",
+"top5": [
+"aloo_methi",
+"palak_paneer",
+"karela_bharta",
+"navrattan_korma",
+"chak_hao_kheer"
+],
+"confidence": 0.983107328414917
+},
+{
+"image": "aloo_methi/2c750ec26b.jpg",
+"true": "aloo_methi",
+"top5": [
+"aloo_methi",
+"palak_paneer",
+"butter_chicken",
+"sohan_papdi",
+"karela_bharta"
+],
+"confidence": 0.9609693288803101
+},
+{
+"image": "aloo_methi/04d19d2fb4.jpg",
+"true": "aloo_methi",
+"top5": [
+"aloo_methi",
+"dal_tadka",
+"butter_chicken",
+"karela_bharta",
+"kuzhi_paniyaram"
+],
+"confidence": 0.9802652597427368
+},
+{
+"image": "aloo_methi/0e6a031183.jpg",
+"true": "aloo_methi",
+"top5": [
+"aloo_methi",
+"palak_paneer",
+"karela_bharta",
+"butter_chicken",
+"rabri"
+],
+"confidence": 0.98128741979599
+},
+{
+"image": "aloo_methi/7dd01e2bbc.jpg",
+"true": "aloo_methi",
+"top5": [
+"aloo_methi",
+"palak_paneer",
+"butter_chicken",
+"aloo_matar",
+"chak_hao_kheer"
+],
+"confidence": 0.9702685475349426
+},
+{
+"image": "aloo_shimla_mirch/29bd94d633.jpg",
+"true": "aloo_shimla_mirch",
+"top5": [
+"aloo_shimla_mirch",
+"kadai_paneer",
+"navrattan_korma",
+"bhindi_masala",
+"aloo_matar"
+],
+"confidence": 0.9643439054489136
+},
+{
+"image": "aloo_shimla_mirch/2c3eb19b7d.jpg",
+"true": "aloo_shimla_mirch",
+"top5": [
+"aloo_shimla_mirch",
+"karela_bharta",
+"pithe",
+"maach_jhol",
+"unni_appam"
+],
+"confidence": 0.7649487853050232
+},
+{
+"image": "aloo_shimla_mirch/0e456d0d57.jpg",
+"true": "aloo_shimla_mirch",
+"top5": [
+"aloo_shimla_mirch",
+"kadai_paneer",
+"navrattan_korma",
+"gavvalu",
+"dal_tadka"
+],
+"confidence": 0.9935604333877563
+},
+{
+"image": "aloo_shimla_mirch/19f2970bdd.jpg",
+"true": "aloo_shimla_mirch",
+"top5": [
+"aloo_shimla_mirch",
+"kadai_paneer",
+"karela_bharta",
+"sandesh",
+"navrattan_korma"
+],
+"confidence": 0.9947299957275391
+},
+{
+"image": "aloo_shimla_mirch/8a9cd7728f.jpg",
+"true": "aloo_shimla_mirch",
+"top5": [
+"aloo_shimla_mirch",
+"kadai_paneer",
+"karela_bharta",
+"maach_jhol",
+"double_ka_meetha"
+],
+"confidence": 0.9381737112998962
+},
+{
+"image": "aloo_tikki/26dba0dd81.jpg",
+"true": "aloo_tikki",
+"top5": [
+"aloo_tikki",
+"karela_bharta",
+"misi_roti",
+"bhindi_masala",
+"aloo_shimla_mirch"
+],
+"confidence": 0.9726459383964539
+},
+{
+"image": "aloo_tikki/2a2944e670.jpg",
+"true": "aloo_tikki",
+"top5": [
+"aloo_tikki",
+"makki_di_roti_sarson_da_saag",
+"kachori",
+"palak_paneer",
+"daal_puri"
+],
+"confidence": 0.9925927519798279
+},
+{
+"image": "aloo_tikki/03b0fedc34.jpg",
+"true": "aloo_tikki",
+"top5": [
+"aloo_tikki",
+"dharwad_pedha",
+"makki_di_roti_sarson_da_saag",
+"adhirasam",
+"sandesh"
+],
+"confidence": 0.9910615086555481
+},
+{
+"image": "aloo_tikki/1ae2362cff.jpg",
+"true": "aloo_tikki",
+"top5": [
+"aloo_tikki",
+"dal_makhani",
+"kofta",
+"ghevar",
+"kalakand"
+],
+"confidence": 0.9765873551368713
+},
+{
+"image": "aloo_tikki/8a2bbb6763.jpg",
+"true": "aloo_tikki",
+"top5": [
+"aloo_tikki",
+"chak_hao_kheer",
+"malapua",
+"daal_puri",
+"makki_di_roti_sarson_da_saag"
+],
+"confidence": 0.9444050788879395
+},
+{
+"image": "anarsa/2e2b1fc3ef.jpg",
+"true": "anarsa",
+"top5": [
+"anarsa",
+"ariselu",
+"gulab_jamun",
+"kofta",
+"poornalu"
+],
+"confidence": 0.9583402276039124
+},
+{
+"image": "anarsa/3c222dedb7.jpg",
+"true": "anarsa",
+"top5": [
+"anarsa",
+"ariselu",
+"adhirasam",
+"daal_puri",
+"chapati"
+],
+"confidence": 0.5105946063995361
+},
+{
+"image": "anarsa/0a1d7d085c.jpg",
+"true": "anarsa",
+"top5": [
+"anarsa",
+"ghevar",
+"imarti",
+"dharwad_pedha",
+"daal_puri"
+],
+"confidence": 0.9279944896697998
+},
+{
+"image": "anarsa/1c5af2c89c.jpg",
+"true": "anarsa",
+"top5": [
+"anarsa",
+"ghevar",
+"kadai_paneer",
+"gulab_jamun",
+"kuzhi_paniyaram"
+],
+"confidence": 0.9955667853355408
+},
+{
+"image": "anarsa/7ecbf8df97.jpg",
+"true": "anarsa",
+"top5": [
+"anarsa",
+"ariselu",
+"ghevar",
+"kofta",
+"daal_puri"
+],
+"confidence": 0.9116123914718628
+},
+{
+"image": "ariselu/2d649b9126.jpg",
+"true": "ariselu",
+"top5": [
+"ariselu",
+"daal_puri",
+"malapua",
+"aloo_tikki",
+"adhirasam"
+],
+"confidence": 0.9625034332275391
+},
+{
+"image": "ariselu/2f98cadba7.jpg",
+"true": "ariselu",
+"top5": [
+"aloo_tikki",
+"ariselu",
+"adhirasam",
+"bhindi_masala",
+"misi_roti"
+],
+"confidence": 0.6599920392036438
+},
+{
+"image": "ariselu/007c4a2229.jpg",
+"true": "ariselu",
+"top5": [
+"adhirasam",
+"ariselu",
+"phirni",
+"lyangcha",
+"pootharekulu"
+],
+"confidence": 0.9232834577560425
+},
+{
+"image": "ariselu/0bcca9f997.jpg",
+"true": "ariselu",
+"top5": [
+"ariselu",
+"adhirasam",
+"phirni",
+"anarsa",
+"naan"
+],
+"confidence": 0.5504794120788574
+},
+{
+"image": "ariselu/8a85b13743.jpg",
+"true": "ariselu",
+"top5": [
+"ariselu",
+"adhirasam",
+"pootharekulu",
+"chicken_tikka",
+"malapua"
+],
+"confidence": 0.9727478623390198
+},
+{
+"image": "bandar_laddu/24bac7157c.jpg",
+"true": "bandar_laddu",
+"top5": [
+"bandar_laddu",
+"kachori",
+"litti_chokha",
+"sohan_halwa",
+"sheera"
+],
+"confidence": 0.6380897164344788
+},
+{
+"image": "bandar_laddu/34a986f1c6.jpg",
+"true": "bandar_laddu",
+"top5": [
+"bandar_laddu",
+"dharwad_pedha",
+"ledikeni",
+"boondi",
+"poornalu"
+],
+"confidence": 0.9980689883232117
+},
+{
+"image": "bandar_laddu/0aaf6f0409.jpg",
+"true": "bandar_laddu",
+"top5": [
+"bandar_laddu",
+"poornalu",
+"malapua",
+"chhena_kheeri",
+"rasgulla"
+],
+"confidence": 0.6343349814414978
+},
+{
+"image": "bandar_laddu/1b478b0569.jpg",
+"true": "bandar_laddu",
+"top5": [
+"bandar_laddu",
+"dharwad_pedha",
+"kajjikaya",
+"ledikeni",
+"anarsa"
+],
+"confidence": 0.9951938986778259
+},
+{
+"image": "bandar_laddu/7d2f6365ad.jpg",
+"true": "bandar_laddu",
+"top5": [
+"bandar_laddu",
+"dharwad_pedha",
+"boondi",
+"malapua",
+"kajjikaya"
+],
+"confidence": 0.9955578446388245
+},
+{
+"image": "basundi/2f88194623.jpg",
+"true": "basundi",
+"top5": [
+"basundi",
+"chhena_kheeri",
+"doodhpak",
+"rabri",
+"sheer_korma"
+],
+"confidence": 0.626642107963562
+},
+{
+"image": "basundi/34f9285d55.jpg",
+"true": "basundi",
+"top5": [
+"phirni",
+"basundi",
+"misti_doi",
+"rabri",
+"karela_bharta"
+],
+"confidence": 0.45011192560195923
+},
+{
+"image": "basundi/07c8fff646.jpg",
+"true": "basundi",
+"top5": [
+"rabri",
+"chhena_kheeri",
+"basundi",
+"bhatura",
+"phirni"
+],
+"confidence": 0.2396818846464157
+},
+{
+"image": "basundi/1b18f801a2.jpg",
+"true": "basundi",
+"top5": [
+"basundi",
+"rabri",
+"karela_bharta",
+"doodhpak",
+"chhena_kheeri"
+],
+"confidence": 0.9828876256942749
+},
+{
+"image": "basundi/7fd14d6e5a.jpg",
+"true": "basundi",
+"top5": [
+"rabri",
+"chhena_kheeri",
+"basundi",
+"doodhpak",
+"lassi"
+],
+"confidence": 0.5386414527893066
+},
+{
+"image": "bhatura/23c3ce067e.jpg",
+"true": "bhatura",
+"top5": [
+"bhatura",
+"daal_puri",
+"kachori",
+"unni_appam",
+"malapua"
+],
+"confidence": 0.971981406211853
+},
+{
+"image": "bhatura/25f97b0569.jpg",
+"true": "bhatura",
+"top5": [
+"bhatura",
+"kajjikaya",
+"daal_puri",
+"cham_cham",
+"kachori"
+],
+"confidence": 0.9774883985519409
+},
+{
+"image": "bhatura/016dd09bb1.jpg",
+"true": "bhatura",
+"top5": [
+"bhatura",
+"daal_puri",
+"kuzhi_paniyaram",
+"lyangcha",
+"daal_baati_churma"
+],
+"confidence": 0.9517537355422974
+},
+{
+"image": "bhatura/14b6125138.jpg",
+"true": "bhatura",
+"top5": [
+"bhatura",
+"dal_makhani",
+"chicken_tikka_masala",
+"ghevar",
+"chana_masala"
+],
+"confidence": 0.9923948049545288
+},
+{
+"image": "bhatura/8a31202469.jpg",
+"true": "bhatura",
+"top5": [
+"bhatura",
+"daal_puri",
+"chicken_razala",
+"sheera",
+"chapati"
+],
+"confidence": 0.9938443899154663
+},
+{
+"image": "bhindi_masala/1f71179ba6.jpg",
+"true": "bhindi_masala",
+"top5": [
+"bhindi_masala",
+"pootharekulu",
+"dal_makhani",
+"dal_tadka",
+"chhena_kheeri"
+],
+"confidence": 0.9833371043205261
+},
+{
+"image": "bhindi_masala/23f644af28.jpg",
+"true": "bhindi_masala",
+"top5": [
+"bhindi_masala",
+"pootharekulu",
+"navrattan_korma",
+"dum_aloo",
+"maach_jhol"
+],
+"confidence": 0.9897812604904175
+},
+{
+"image": "bhindi_masala/06d2073358.jpg",
+"true": "bhindi_masala",
+"top5": [
+"bhindi_masala",
+"bhatura",
+"navrattan_korma",
+"pootharekulu",
+"karela_bharta"
+],
+"confidence": 0.9870976805686951
+},
+{
+"image": "bhindi_masala/0bca32a43c.jpg",
+"true": "bhindi_masala",
+"top5": [
+"bhindi_masala",
+"bhatura",
+"pootharekulu",
+"aloo_shimla_mirch",
+"chak_hao_kheer"
+],
+"confidence": 0.9849749207496643
+},
+{
+"image": "bhindi_masala/8d42b9557a.jpg",
+"true": "bhindi_masala",
+"top5": [
+"bhindi_masala",
+"pootharekulu",
+"karela_bharta",
+"chak_hao_kheer",
+"bhatura"
+],
+"confidence": 0.991257905960083
+},
+{
+"image": "biryani/37e594ee51.jpg",
+"true": "biryani",
+"top5": [
+"biryani",
+"chak_hao_kheer",
+"chicken_razala",
+"pootharekulu",
+"bandar_laddu"
+],
+"confidence": 0.9949294328689575
+},
+{
+"image": "biryani/46b318a675.jpg",
+"true": "biryani",
+"top5": [
+"biryani",
+"chicken_tikka",
+"poha",
+"double_ka_meetha",
+"kofta"
+],
+"confidence": 0.9870632290840149
+},
+{
+"image": "biryani/05af7f1839.jpg",
+"true": "biryani",
+"top5": [
+"biryani",
+"poha",
+"chak_hao_kheer",
+"navrattan_korma",
+"aloo_methi"
+],
+"confidence": 0.998111367225647
+},
+{
+"image": "biryani/21db32c9fa.jpg",
+"true": "biryani",
+"top5": [
+"biryani",
+"poha",
+"aloo_gobi",
+"sheer_korma",
+"chak_hao_kheer"
+],
+"confidence": 0.9959898591041565
+},
+{
+"image": "biryani/6d6cb5a684.jpg",
+"true": "biryani",
+"top5": [
+"biryani",
+"chicken_razala",
+"bandar_laddu",
+"poha",
+"pootharekulu"
+],
+"confidence": 0.9933070540428162
+},
+{
+"image": "boondi/2b246cfea4.jpg",
+"true": "boondi",
+"top5": [
+"boondi",
+"poha",
+"sheera",
+"aloo_tikki",
+"karela_bharta"
+],
+"confidence": 0.9861787557601929
+},
+{
+"image": "boondi/2dff59f5e6.jpg",
+"true": "boondi",
+"top5": [
+"boondi",
+"sheera",
+"rasgulla",
+"ras_malai",
+"chicken_razala"
+],
+"confidence": 0.984066367149353
+},
+{
+"image": "boondi/03ccb4d6aa.jpg",
+"true": "boondi",
+"top5": [
+"boondi",
+"chana_masala",
+"poha",
+"gavvalu",
+"aloo_gobi"
+],
+"confidence": 0.9905417561531067
+},
+{
+"image": "boondi/0f14f94a16.jpg",
+"true": "boondi",
+"top5": [
+"boondi",
+"gavvalu",
+"daal_puri",
+"pithe",
+"sheera"
+],
+"confidence": 0.983323872089386
+},
+{
+"image": "boondi/7c3122b2d8.jpg",
+"true": "boondi",
+"top5": [
+"boondi",
+"sheera",
+"kajjikaya",
+"bandar_laddu",
+"anarsa"
+],
+"confidence": 0.9096351265907288
+},
+{
+"image": "butter_chicken/22add70391.jpg",
+"true": "butter_chicken",
+"top5": [
+"butter_chicken",
+"chicken_tikka_masala",
+"chicken_tikka",
+"maach_jhol",
+"paneer_butter_masala"
+],
+"confidence": 0.977007269859314
+},
+{
+"image": "butter_chicken/2a5dc2406a.jpg",
+"true": "butter_chicken",
+"top5": [
+"chicken_tikka",
+"chicken_tikka_masala",
+"butter_chicken",
+"chicken_razala",
+"daal_baati_churma"
+],
+"confidence": 0.6269044876098633
+},
+{
+"image": "butter_chicken/03b22cbe13.jpg",
+"true": "butter_chicken",
+"top5": [
+"butter_chicken",
+"chicken_tikka",
+"chicken_tikka_masala",
+"maach_jhol",
+"paneer_butter_masala"
+],
+"confidence": 0.9795178174972534
+},
+{
+"image": "butter_chicken/15a368b1e9.jpg",
+"true": "butter_chicken",
+"top5": [
+"dal_makhani",
+"butter_chicken",
+"gavvalu",
+"pithe",
+"navrattan_korma"
+],
+"confidence": 0.3323778212070465
+},
+{
+"image": "butter_chicken/7d334aaa93.jpg",
+"true": "butter_chicken",
+"top5": [
+"butter_chicken",
+"chicken_tikka_masala",
+"chicken_tikka",
+"chicken_razala",
+"rabri"
+],
+"confidence": 0.9737106561660767
+},
+{
+"image": "chak_hao_kheer/1fb2d40f11.jpg",
+"true": "chak_hao_kheer",
+"top5": [
+"chak_hao_kheer",
+"dal_makhani",
+"adhirasam",
+"boondi",
+"bhatura"
+],
+"confidence": 0.997292697429657
+},
+{
+"image": "chak_hao_kheer/2c605320a8.jpg",
+"true": "chak_hao_kheer",
+"top5": [
+"chak_hao_kheer",
+"basundi",
+"rabri",
+"doodhpak",
+"lyangcha"
+],
+"confidence": 0.35689419507980347
+},
+{
+"image": "chak_hao_kheer/05d97dc66c.jpg",
+"true": "chak_hao_kheer",
+"top5": [
+"doodhpak",
+"chhena_kheeri",
+"rabri",
+"dal_tadka",
+"basundi"
+],
+"confidence": 0.9001301527023315
+},
+{
+"image": "chak_hao_kheer/0cb60f7bda.jpg",
+"true": "chak_hao_kheer",
+"top5": [
+"chak_hao_kheer",
+"aloo_methi",
+"lyangcha",
+"biryani",
+"sheer_korma"
+],
+"confidence": 0.9930903315544128
+},
+{
+"image": "chak_hao_kheer/7b149704ee.jpg",
+"true": "chak_hao_kheer",
+"top5": [
+"bhindi_masala",
+"karela_bharta",
+"chak_hao_kheer",
+"chikki",
+"kakinada_khaja"
+],
+"confidence": 0.46848389506340027
+},
+{
+"image": "cham_cham/23ca1b50cd.jpg",
+"true": "cham_cham",
+"top5": [
+"cham_cham",
+"pithe",
+"dharwad_pedha",
+"gavvalu",
+"lyangcha"
+],
+"confidence": 0.9608708620071411
+},
+{
+"image": "cham_cham/2da12af810.jpg",
+"true": "cham_cham",
+"top5": [
+"cham_cham",
+"sandesh",
+"gavvalu",
+"rasgulla",
+"pithe"
+],
+"confidence": 0.9745690822601318
+},
+{
+"image": "cham_cham/015ef2bd98.jpg",
+"true": "cham_cham",
+"top5": [
+"cham_cham",
+"ras_malai",
+"kakinada_khaja",
+"imarti",
+"lyangcha"
+],
+"confidence": 0.9925740957260132
+},
+{
+"image": "cham_cham/11a818e3f6.jpg",
+"true": "cham_cham",
+"top5": [
+"rasgulla",
+"bandar_laddu",
+"cham_cham",
+"kuzhi_paniyaram",
+"doodhpak"
+],
+"confidence": 0.9825390577316284
+},
+{
+"image": "cham_cham/6a737cbbd0.jpg",
+"true": "cham_cham",
+"top5": [
+"cham_cham",
+"lyangcha",
+"ledikeni",
+"boondi",
+"bandar_laddu"
+],
+"confidence": 0.45076650381088257
+},
+{
+"image": "chana_masala/35de0c1fb5.jpg",
+"true": "chana_masala",
+"top5": [
+"chana_masala",
+"bhatura",
+"dal_makhani",
+"aloo_matar",
+"kadai_paneer"
+],
+"confidence": 0.9869019985198975
+},
+{
+"image": "chana_masala/3c23fa9de8.jpg",
+"true": "chana_masala",
+"top5": [
+"chana_masala",
+"dum_aloo",
+"dal_makhani",
+"bhatura",
+"palak_paneer"
+],
+"confidence": 0.9862853288650513
+},
+{
+"image": "chana_masala/07e055727b.jpg",
+"true": "chana_masala",
+"top5": [
+"chana_masala",
+"chicken_tikka_masala",
+"butter_chicken",
+"aloo_matar",
+"dal_makhani"
+],
+"confidence": 0.9805338382720947
+},
+{
+"image": "chana_masala/22f9414273.jpg",
+"true": "chana_masala",
+"top5": [
+"chana_masala",
+"chicken_tikka_masala",
+"dum_aloo",
+"dal_makhani",
+"bhatura"
+],
+"confidence": 0.9845592379570007
+},
+{
+"image": "chana_masala/8aa8e155da.jpg",
+"true": "chana_masala",
+"top5": [
+"chana_masala",
+"dum_aloo",
+"bhatura",
+"kadai_paneer",
+"qubani_ka_meetha"
+],
+"confidence": 0.9904470443725586
+},
+{
+"image": "chapati/29ac49412d.jpg",
+"true": "chapati",
+"top5": [
+"chapati",
+"navrattan_korma",
+"naan",
+"shrikhand",
+"bhatura"
+],
+"confidence": 0.9931448698043823
+},
+{
+"image": "chapati/2a74582aa6.jpg",
+"true": "chapati",
+"top5": [
+"chapati",
+"misi_roti",
+"naan",
+"dal_makhani",
+"lyangcha"
+],
+"confidence": 0.9409452676773071
+},
+{
+"image": "chapati/017d206bca.jpg",
+"true": "chapati",
+"top5": [
+"chapati",
+"misi_roti",
+"aloo_shimla_mirch",
+"chhena_kheeri",
+"navrattan_korma"
+],
+"confidence": 0.9843443036079407
+},
+{
+"image": "chapati/14a01617e4.jpg",
+"true": "chapati",
+"top5": [
+"chapati",
+"naan",
+"misi_roti",
+"butter_chicken",
+"dal_makhani"
+],
+"confidence": 0.885517954826355
+},
+{
+"image": "chapati/8d039baaee.jpg",
+"true": "chapati",
+"top5": [
+"chapati",
+"misi_roti",
+"malapua",
+"aloo_shimla_mirch",
+"chhena_kheeri"
+],
+"confidence": 0.9904824495315552
+},
+{
+"image": "chhena_kheeri/39e78dadb1.jpg",
+"true": "chhena_kheeri",
+"top5": [
+"dharwad_pedha",
+"shankarpali",
+"pootharekulu",
+"double_ka_meetha",
+"kakinada_khaja"
+],
+"confidence": 0.2663005292415619
+},
+{
+"image": "chhena_kheeri/3ca82b9f5b.jpg",
+"true": "chhena_kheeri",
+"top5": [
+"basundi",
+"rabri",
+"ras_malai",
+"karela_bharta",
+"sheer_korma"
+],
+"confidence": 0.6173220276832581
+},
+{
+"image": "chhena_kheeri/0a81441dd7.jpg",
+"true": "chhena_kheeri",
+"top5": [
+"chhena_kheeri",
+"basundi",
+"shrikhand",
+"doodhpak",
+"chak_hao_kheer"
+],
+"confidence": 0.9652848243713379
+},
+{
+"image": "chhena_kheeri/0db0e54368.jpg",
+"true": "chhena_kheeri",
+"top5": [
+"chhena_kheeri",
+"phirni",
+"doodhpak",
+"rabri",
+"sheera"
+],
+"confidence": 0.9894110560417175
+},
+{
+"image": "chhena_kheeri/7faafd75ca.jpg",
+"true": "chhena_kheeri",
+"top5": [
+"dal_tadka",
+"chhena_kheeri",
+"doodhpak",
+"lyangcha",
+"boondi"
+],
+"confidence": 0.4494059085845947
+},
+{
+"image": "chicken_razala/2a957e9a1e.jpg",
+"true": "chicken_razala",
+"top5": [
+"chicken_razala",
+"chhena_kheeri",
+"bhatura",
+"pootharekulu",
+"palak_paneer"
+],
+"confidence": 0.9514743685722351
+},
+{
+"image": "chicken_razala/2cd46b6e86.jpg",
+"true": "chicken_razala",
+"top5": [
+"chicken_razala",
+"maach_jhol",
+"karela_bharta",
+"double_ka_meetha",
+"butter_chicken"
+],
+"confidence": 0.9884356260299683
+},
+{
+"image": "chicken_razala/025c44bb12.jpg",
+"true": "chicken_razala",
+"top5": [
+"chicken_razala",
+"maach_jhol",
+"double_ka_meetha",
+"biryani",
+"sheera"
+],
+"confidence": 0.9611949920654297
+},
+{
+"image": "chicken_razala/11e2a2a599.jpg",
+"true": "chicken_razala",
+"top5": [
+"chicken_razala",
+"sheer_korma",
+"bhatura",
+"chak_hao_kheer",
+"lassi"
+],
+"confidence": 0.9927496910095215
+},
+{
+"image": "chicken_razala/7f4bcc7e62.jpg",
+"true": "chicken_razala",
+"top5": [
+"chicken_razala",
+"butter_chicken",
+"chhena_kheeri",
+"daal_puri",
+"poornalu"
+],
+"confidence": 0.9668535590171814
+},
+{
+"image": "chicken_tikka/31d89bc9b5.jpg",
+"true": "chicken_tikka",
+"top5": [
+"chicken_tikka_masala",
+"butter_chicken",
+"chicken_tikka",
+"kadhi_pakoda",
+"navrattan_korma"
+],
+"confidence": 0.8045854568481445
+},
+{
+"image": "chicken_tikka/3a47674d70.jpg",
+"true": "chicken_tikka",
+"top5": [
+"chicken_tikka_masala",
+"chicken_tikka",
+"butter_chicken",
+"kadai_paneer",
+"palak_paneer"
+],
+"confidence": 0.9775240421295166
+},
+{
+"image": "chicken_tikka/0d9cd4df8b.jpg",
+"true": "chicken_tikka",
+"top5": [
+"chicken_tikka_masala",
+"butter_chicken",
+"chicken_tikka",
+"kadhi_pakoda",
+"dal_makhani"
+],
+"confidence": 0.9563301801681519
+},
+{
+"image": "chicken_tikka/1d27d9a45b.jpg",
+"true": "chicken_tikka",
+"top5": [
+"chicken_tikka",
+"kofta",
+"phirni",
+"chak_hao_kheer",
+"daal_baati_churma"
+],
+"confidence": 0.974097728729248
+},
+{
+"image": "chicken_tikka/8bae999e5f.jpg",
+"true": "chicken_tikka",
+"top5": [
+"chicken_tikka",
+"chicken_tikka_masala",
+"imarti",
+"sohan_papdi",
+"chak_hao_kheer"
+],
+"confidence": 0.9799715876579285
+},
+{
+"image": "chicken_tikka_masala/2c1a215ee1.jpg",
+"true": "chicken_tikka_masala",
+"top5": [
+"chicken_tikka",
+"chicken_tikka_masala",
+"biryani",
+"pithe",
+"maach_jhol"
+],
+"confidence": 0.9642839431762695
+},
+{
+"image": "chicken_tikka_masala/2f49789828.jpg",
+"true": "chicken_tikka_masala",
+"top5": [
+"chicken_tikka",
+"chicken_tikka_masala",
+"butter_chicken",
+"biryani",
+"maach_jhol"
+],
+"confidence": 0.6471750736236572
+},
+{
+"image": "chicken_tikka_masala/09dcbbc290.jpg",
+"true": "chicken_tikka_masala",
+"top5": [
+"chicken_tikka_masala",
+"butter_chicken",
+"chicken_tikka",
+"chicken_razala",
+"aloo_gobi"
+],
+"confidence": 0.8625242114067078
+},
+{
+"image": "chicken_tikka_masala/15ec744db6.jpg",
+"true": "chicken_tikka_masala",
+"top5": [
+"chicken_tikka_masala",
+"butter_chicken",
+"chicken_tikka",
+"biryani",
+"ledikeni"
+],
+"confidence": 0.7899863123893738
+},
+{
+"image": "chicken_tikka_masala/7c9a3293e3.jpg",
+"true": "chicken_tikka_masala",
+"top5": [
+"chicken_tikka",
+"chicken_tikka_masala",
+"kofta",
+"daal_baati_churma",
+"unni_appam"
+],
+"confidence": 0.9557755589485168
+},
+{
+"image": "chikki/2bba91f416.jpg",
+"true": "chikki",
+"top5": [
+"chikki",
+"sohan_halwa",
+"kakinada_khaja",
+"kalakand",
+"qubani_ka_meetha"
+],
+"confidence": 0.9822273850440979
+},
+{
+"image": "chikki/2bf506de15.jpg",
+"true": "chikki",
+"top5": [
+"chikki",
+"mysore_pak",
+"sohan_halwa",
+"dal_tadka",
+"butter_chicken"
+],
+"confidence": 0.9465215802192688
+},
+{
+"image": "chikki/01ee118b53.jpg",
+"true": "chikki",
+"top5": [
+"chikki",
+"kalakand",
+"sohan_halwa",
+"litti_chokha",
+"chicken_tikka_masala"
+],
+"confidence": 0.8976250886917114
+},
+{
+"image": "chikki/1a8f53618e.jpg",
+"true": "chikki",
+"top5": [
+"chikki",
+"shankarpali",
+"mysore_pak",
+"daal_puri",
+"ariselu"
+],
+"confidence": 0.8086262345314026
+},
+{
+"image": "chikki/7c587bd3ca.jpg",
+"true": "chikki",
+"top5": [
+"chikki",
+"sohan_halwa",
+"mysore_pak",
+"sohan_papdi",
+"kakinada_khaja"
+],
+"confidence": 0.9906821250915527
+},
+{
+"image": "daal_baati_churma/2fa42fc04d.jpg",
+"true": "daal_baati_churma",
+"top5": [
+"daal_baati_churma",
+"litti_chokha",
+"pithe",
+"navrattan_korma",
+"dum_aloo"
+],
+"confidence": 0.9949712753295898
+},
+{
+"image": "daal_baati_churma/3a4906810d.jpg",
+"true": "daal_baati_churma",
+"top5": [
+"daal_baati_churma",
+"basundi",
+"litti_chokha",
+"pithe",
+"navrattan_korma"
+],
+"confidence": 0.9923614263534546
+},
+{
+"image": "daal_baati_churma/03fe11acf9.jpg",
+"true": "daal_baati_churma",
+"top5": [
+"daal_baati_churma",
+"dal_tadka",
+"dal_makhani",
+"litti_chokha",
+"kofta"
+],
+"confidence": 0.8371099233627319
+},
+{
+"image": "daal_baati_churma/1a6dfec388.jpg",
+"true": "daal_baati_churma",
+"top5": [
+"daal_baati_churma",
+"litti_chokha",
+"dal_makhani",
+"dum_aloo",
+"basundi"
+],
+"confidence": 0.9825838208198547
+},
+{
+"image": "daal_baati_churma/7caeb867eb.jpg",
+"true": "daal_baati_churma",
+"top5": [
+"daal_baati_churma",
+"kachori",
+"makki_di_roti_sarson_da_saag",
+"litti_chokha",
+"daal_puri"
+],
+"confidence": 0.8350894451141357
+},
+{
+"image": "daal_puri/2e1739187c.jpg",
+"true": "daal_puri",
+"top5": [
+"chapati",
+"makki_di_roti_sarson_da_saag",
+"daal_puri",
+"naan",
+"misi_roti"
+],
+"confidence": 0.20703990757465363
+},
+{
+"image": "daal_puri/2eca41682f.jpg",
+"true": "daal_puri",
+"top5": [
+"daal_puri",
+"misi_roti",
+"kachori",
+"bhatura",
+"dum_aloo"
+],
+"confidence": 0.8947683572769165
+},
+{
+"image": "daal_puri/03a1d9ee66.jpg",
+"true": "daal_puri",
+"top5": [
+"bhatura",
+"kachori",
+"daal_puri",
+"chhena_kheeri",
+"kajjikaya"
+],
+"confidence": 0.5681242942810059
+},
+{
+"image": "daal_puri/0f5a631e67.jpg",
+"true": "daal_puri",
+"top5": [
+"daal_puri",
+"kachori",
+"ariselu",
+"kajjikaya",
+"malapua"
+],
+"confidence": 0.87627774477005
+},
+{
+"image": "daal_puri/8d0afb4d37.jpg",
+"true": "daal_puri",
+"top5": [
+"daal_puri",
+"kachori",
+"bhatura",
+"navrattan_korma",
+"chapati"
+],
+"confidence": 0.6719467043876648
+},
+{
+"image": "dal_makhani/26e5f6ecea.jpg",
+"true": "dal_makhani",
+"top5": [
+"dal_makhani",
+"palak_paneer",
+"dal_tadka",
+"bhatura",
+"chana_masala"
+],
+"confidence": 0.9839305281639099
+},
+{
+"image": "dal_makhani/2a92e8ca1f.jpg",
+"true": "dal_makhani",
+"top5": [
+"dal_makhani",
+"bhatura",
+"chak_hao_kheer",
+"chana_masala",
+"qubani_ka_meetha"
+],
+"confidence": 0.99522864818573
+},
+{
+"image": "dal_makhani/01e577eea5.jpg",
+"true": "dal_makhani",
+"top5": [
+"dal_makhani",
+"paneer_butter_masala",
+"jalebi",
+"daal_baati_churma",
+"phirni"
+],
+"confidence": 0.7730887532234192
+},
+{
+"image": "dal_makhani/0ed10a993c.jpg",
+"true": "dal_makhani",
+"top5": [
+"dal_makhani",
+"karela_bharta",
+"bhatura",
+"chak_hao_kheer",
+"sheera"
+],
+"confidence": 0.9953775405883789
+},
+{
+"image": "dal_makhani/72ba0c4387.jpg",
+"true": "dal_makhani",
+"top5": [
+"dal_makhani",
+"bhatura",
+"sheer_korma",
+"navrattan_korma",
+"chak_hao_kheer"
+],
+"confidence": 0.9655413627624512
+},
+{
+"image": "dal_tadka/23ecb0b167.jpg",
+"true": "dal_tadka",
+"top5": [
+"dal_tadka",
+"kadhi_pakoda",
+"lyangcha",
+"chana_masala",
+"aloo_matar"
+],
+"confidence": 0.972409725189209
+},
+{
+"image": "dal_tadka/2a33a6928b.jpg",
+"true": "dal_tadka",
+"top5": [
+"dal_tadka",
+"kadhi_pakoda",
+"karela_bharta",
+"aloo_shimla_mirch",
+"dal_makhani"
+],
+"confidence": 0.9922641515731812
+},
+{
+"image": "dal_tadka/007d59d67b.jpg",
+"true": "dal_tadka",
+"top5": [
+"dal_tadka",
+"dal_makhani",
+"karela_bharta",
+"kadhi_pakoda",
+"dum_aloo"
+],
+"confidence": 0.9806801080703735
+},
+{
+"image": "dal_tadka/12a88bc3f3.jpg",
+"true": "dal_tadka",
+"top5": [
+"dal_tadka",
+"aloo_matar",
+"dal_makhani",
+"karela_bharta",
+"doodhpak"
+],
+"confidence": 0.9836820960044861
+},
+{
+"image": "dal_tadka/7d2e45b656.jpg",
+"true": "dal_tadka",
+"top5": [
+"dal_tadka",
+"karela_bharta",
+"aloo_matar",
+"dal_makhani",
+"chicken_tikka_masala"
+],
+"confidence": 0.9869416356086731
+},
+{
+"image": "dharwad_pedha/26d3303d9a.jpg",
+"true": "dharwad_pedha",
+"top5": [
+"dharwad_pedha",
+"anarsa",
+"boondi",
+"basundi",
+"naan"
+],
+"confidence": 0.9965037107467651
+},
+{
+"image": "dharwad_pedha/2d6a3e18e9.jpg",
+"true": "dharwad_pedha",
+"top5": [
+"dharwad_pedha",
+"boondi",
+"mysore_pak",
+"anarsa",
+"chicken_tikka_masala"
+],
+"confidence": 0.9950030446052551
+},
+{
+"image": "dharwad_pedha/05bc352b60.jpg",
+"true": "dharwad_pedha",
+"top5": [
+"dharwad_pedha",
+"boondi",
+"ras_malai",
+"misti_doi",
+"unni_appam"
+],
+"confidence": 0.9831374883651733
+},
+{
+"image": "dharwad_pedha/0da65c469e.jpg",
+"true": "dharwad_pedha",
+"top5": [
+"dharwad_pedha",
+"shankarpali",
+"kakinada_khaja",
+"mysore_pak",
+"boondi"
+],
+"confidence": 0.9922699928283691
+},
+{
+"image": "dharwad_pedha/8c16a386bb.jpg",
+"true": "dharwad_pedha",
+"top5": [
+"dharwad_pedha",
+"bandar_laddu",
+"mysore_pak",
+"gulab_jamun",
+"unni_appam"
+],
+"confidence": 0.9891473054885864
+},
+{
+"image": "doodhpak/35f7b88514.jpg",
+"true": "doodhpak",
+"top5": [
+"doodhpak",
+"chhena_kheeri",
+"dal_tadka",
+"rabri",
+"sheer_korma"
+],
+"confidence": 0.983098566532135
+},
+{
+"image": "doodhpak/3a27e58575.jpg",
+"true": "doodhpak",
+"top5": [
+"doodhpak",
+"dal_tadka",
+"chhena_kheeri",
+"rabri",
+"phirni"
+],
+"confidence": 0.9503229260444641
+},
+{
+"image": "doodhpak/0a3b7add45.jpg",
+"true": "doodhpak",
+"top5": [
+"doodhpak",
+"basundi",
+"rabri",
+"chak_hao_kheer",
+"sheer_korma"
+],
+"confidence": 0.3434962034225464
+},
+{
+"image": "doodhpak/1c289f11b8.jpg",
+"true": "doodhpak",
+"top5": [
+"doodhpak",
+"rabri",
+"chhena_kheeri",
+"kalakand",
+"sheer_korma"
+],
+"confidence": 0.9776556491851807
+},
+{
+"image": "doodhpak/7bfa1f53d6.jpg",
+"true": "doodhpak",
+"top5": [
+"doodhpak",
+"basundi",
+"rabri",
+"kadhi_pakoda",
+"qubani_ka_meetha"
+],
+"confidence": 0.9898309111595154
+},
+{
+"image": "double_ka_meetha/1ce6f1b2dd.jpg",
+"true": "double_ka_meetha",
+"top5": [
+"double_ka_meetha",
+"malapua",
+"bhatura",
+"qubani_ka_meetha",
+"kadai_paneer"
+],
+"confidence": 0.9338759779930115
+},
+{
+"image": "double_ka_meetha/26ffd94fa5.jpg",
+"true": "double_ka_meetha",
+"top5": [
+"double_ka_meetha",
+"sohan_halwa",
+"gulab_jamun",
+"kadai_paneer",
+"daal_baati_churma"
+],
+"confidence": 0.9528404474258423
+},
+{
+"image": "double_ka_meetha/06f40cb05a.jpg",
+"true": "double_ka_meetha",
+"top5": [
+"double_ka_meetha",
+"kadai_paneer",
+"gulab_jamun",
+"qubani_ka_meetha",
+"karela_bharta"
+],
+"confidence": 0.9839423298835754
+},
+{
+"image": "double_ka_meetha/0d63dd091d.jpg",
+"true": "double_ka_meetha",
+"top5": [
+"double_ka_meetha",
+"qubani_ka_meetha",
+"sheera",
+"navrattan_korma",
+"malapua"
+],
+"confidence": 0.9868084788322449
+},
+{
+"image": "double_ka_meetha/7f05d7e6c9.jpg",
+"true": "double_ka_meetha",
+"top5": [
+"sheera",
+"navrattan_korma",
+"double_ka_meetha",
+"qubani_ka_meetha",
+"gavvalu"
+],
+"confidence": 0.9268338084220886
+},
+{
+"image": "dum_aloo/2b18ac0978.jpg",
+"true": "dum_aloo",
+"top5": [
+"dum_aloo",
+"kofta",
+"misi_roti",
+"butter_chicken",
+"pithe"
+],
+"confidence": 0.590636134147644
+},
+{
+"image": "dum_aloo/32bdacd41c.jpg",
+"true": "dum_aloo",
+"top5": [
+"dum_aloo",
+"kofta",
+"kadhi_pakoda",
+"gulab_jamun",
+"rasgulla"
+],
+"confidence": 0.8927050232887268
+},
+{
+"image": "dum_aloo/06c2920644.jpg",
+"true": "dum_aloo",
+"top5": [
+"dum_aloo",
+"aloo_matar",
+"malapua",
+"aloo_methi",
+"dal_tadka"
+],
+"confidence": 0.9963141083717346
+},
+{
+"image": "dum_aloo/0f6f96ecec.jpg",
+"true": "dum_aloo",
+"top5": [
+"dum_aloo",
+"chicken_tikka_masala",
+"chicken_tikka",
+"aloo_matar",
+"ras_malai"
+],
+"confidence": 0.997376561164856
+},
+{
+"image": "dum_aloo/6ae8ad7d36.jpg",
+"true": "dum_aloo",
+"top5": [
+"dum_aloo",
+"kofta",
+"ras_malai",
+"butter_chicken",
+"aloo_matar"
+],
+"confidence": 0.9593665599822998
+},
+{
+"image": "gajar_ka_halwa/2b22d04ca0.jpg",
+"true": "gajar_ka_halwa",
+"top5": [
+"gajar_ka_halwa",
+"double_ka_meetha",
+"karela_bharta",
+"bhindi_masala",
+"sohan_halwa"
+],
+"confidence": 0.9734805226325989
+},
+{
+"image": "gajar_ka_halwa/2dacf7a129.jpg",
+"true": "gajar_ka_halwa",
+"top5": [
+"gajar_ka_halwa",
+"karela_bharta",
+"biryani",
+"sheer_korma",
+"basundi"
+],
+"confidence": 0.9684144258499146
+},
+{
+"image": "gajar_ka_halwa/0b18223d3f.jpg",
+"true": "gajar_ka_halwa",
+"top5": [
+"gajar_ka_halwa",
+"basundi",
+"biryani",
+"ledikeni",
+"sheera"
+],
+"confidence": 0.9878749251365662
+},
+{
+"image": "gajar_ka_halwa/19eb1e1343.jpg",
+"true": "gajar_ka_halwa",
+"top5": [
+"gajar_ka_halwa",
+"double_ka_meetha",
+"lassi",
+"karela_bharta",
+"qubani_ka_meetha"
+],
+"confidence": 0.9716566205024719
+},
+{
+"image": "gajar_ka_halwa/7f667a3d88.jpg",
+"true": "gajar_ka_halwa",
+"top5": [
+"gajar_ka_halwa",
+"basundi",
+"karela_bharta",
+"poha",
+"biryani"
+],
+"confidence": 0.9851401448249817
+},
+{
+"image": "gavvalu/24bbe231c8.jpg",
+"true": "gavvalu",
+"top5": [
+"gavvalu",
+"navrattan_korma",
+"basundi",
+"imarti",
+"shrikhand"
+],
+"confidence": 0.9905409216880798
+},
+{
+"image": "gavvalu/2cf21d246f.jpg",
+"true": "gavvalu",
+"top5": [
+"gavvalu",
+"shankarpali",
+"daal_puri",
+"butter_chicken",
+"kajjikaya"
+],
+"confidence": 0.952376663684845
+},
+{
+"image": "gavvalu/0b58b992d2.jpg",
+"true": "gavvalu",
+"top5": [
+"gavvalu",
+"daal_puri",
+"pithe",
+"basundi",
+"butter_chicken"
+],
+"confidence": 0.9301756620407104
+},
+{
+"image": "gavvalu/14c08923f6.jpg",
+"true": "gavvalu",
+"top5": [
+"gavvalu",
+"basundi",
+"cham_cham",
+"rabri",
+"kadhi_pakoda"
+],
+"confidence": 0.9918135404586792
+},
+{
+"image": "gavvalu/6e8117ecbc.jpg",
+"true": "gavvalu",
+"top5": [
+"gavvalu",
+"boondi",
+"ledikeni",
+"daal_puri",
+"butter_chicken"
+],
+"confidence": 0.9855843186378479
+},
+{
+"image": "ghevar/2d0482db40.jpg",
+"true": "ghevar",
+"top5": [
+"ghevar",
+"gajar_ka_halwa",
+"sheera",
+"imarti",
+"bhatura"
+],
+"confidence": 0.9786030650138855
+},
+{
+"image": "ghevar/32ea218af4.jpg",
+"true": "ghevar",
+"top5": [
+"ghevar",
+"sutar_feni",
+"imarti",
+"anarsa",
+"navrattan_korma"
+],
+"confidence": 0.9878018498420715
+},
+{
+"image": "ghevar/06ab0d6aa8.jpg",
+"true": "ghevar",
+"top5": [
+"ghevar",
+"sohan_halwa",
+"aloo_tikki",
+"kalakand",
+"misi_roti"
+],
+"confidence": 0.9954410791397095
+},
+{
+"image": "ghevar/1a4c6f4cf2.jpg",
+"true": "ghevar",
+"top5": [
+"ghevar",
+"rabri",
+"sheer_korma",
+"kajjikaya",
+"chhena_kheeri"
+],
+"confidence": 0.9792816638946533
+},
+{
+"image": "ghevar/6fe224a53d.jpg",
+"true": "ghevar",
+"top5": [
+"ghevar",
+"gajar_ka_halwa",
+"aloo_tikki",
+"shrikhand",
+"cham_cham"
+],
+"confidence": 0.9926215410232544
+},
+{
+"image": "gulab_jamun/0f36acf1ce.jpg",
+"true": "gulab_jamun",
+"top5": [
+"ledikeni",
+"gulab_jamun",
+"unni_appam",
+"lyangcha",
+"bandar_laddu"
+],
+"confidence": 0.9460194706916809
+},
+{
+"image": "gulab_jamun/1b6060cb40.jpg",
+"true": "gulab_jamun",
+"top5": [
+"gulab_jamun",
+"ledikeni",
+"ghevar",
+"rabri",
+"sandesh"
+],
+"confidence": 0.8199508190155029
+},
+{
+"image": "gulab_jamun/06b493f201.jpg",
+"true": "gulab_jamun",
+"top5": [
+"gulab_jamun",
+"ledikeni",
+"ras_malai",
+"sheer_korma",
+"bandar_laddu"
+],
+"confidence": 0.3140439987182617
+},
+{
+"image": "gulab_jamun/0a8b79f96d.jpg",
+"true": "gulab_jamun",
+"top5": [
+"ledikeni",
+"gulab_jamun",
+"bandar_laddu",
+"unni_appam",
+"lyangcha"
+],
+"confidence": 0.9821901321411133
+},
+{
+"image": "gulab_jamun/7f67f6fa4c.jpg",
+"true": "gulab_jamun",
+"top5": [
+"gulab_jamun",
+"ledikeni",
+"unni_appam",
+"qubani_ka_meetha",
+"chhena_kheeri"
+],
+"confidence": 0.7643324136734009
+},
+{
+"image": "imarti/1f0531e071.jpg",
+"true": "imarti",
+"top5": [
+"imarti",
+"daal_puri",
+"sheera",
+"jalebi",
+"ghevar"
+],
+"confidence": 0.992760419845581
+},
+{
+"image": "imarti/2b03dcc53c.jpg",
+"true": "imarti",
+"top5": [
+"jalebi",
+"imarti",
+"mysore_pak",
+"aloo_tikki",
+"cham_cham"
+],
+"confidence": 0.8356935381889343
+},
+{
+"image": "imarti/02e30fd284.jpg",
+"true": "imarti",
+"top5": [
+"imarti",
+"doodhpak",
+"ghevar",
+"daal_puri",
+"bhatura"
+],
+"confidence": 0.9964547157287598
+},
+{
+"image": "imarti/0f3f18e961.jpg",
+"true": "imarti",
+"top5": [
+"imarti",
+"gavvalu",
+"jalebi",
+"cham_cham",
+"bhatura"
+],
+"confidence": 0.9901532530784607
+},
+{
+"image": "imarti/6c7adf44cc.jpg",
+"true": "imarti",
+"top5": [
+"imarti",
+"jalebi",
+"daal_puri",
+"aloo_matar",
+"gajar_ka_halwa"
+],
+"confidence": 0.9828786849975586
+},
+{
+"image": "jalebi/cb4adc4473.jpg",
+"true": "jalebi",
+"top5": [
+"jalebi",
+"imarti",
+"chhena_kheeri",
+"shrikhand",
+"sheer_korma"
+],
+"confidence": 0.9784293174743652
+},
+{
+"image": "jalebi/d60a8b7078.jpg",
+"true": "jalebi",
+"top5": [
+"jalebi",
+"kakinada_khaja",
+"sutar_feni",
+"butter_chicken",
+"malapua"
+],
+"confidence": 0.9899560213088989
+},
+{
+"image": "jalebi/b938e6d859.jpg",
+"true": "jalebi",
+"top5": [
+"jalebi",
+"chhena_kheeri",
+"kakinada_khaja",
+"kachori",
+"dal_tadka"
+],
+"confidence": 0.9890987873077393
+},
+{
+"image": "jalebi/c479c85e7e.jpg",
+"true": "jalebi",
+"top5": [
+"jalebi",
+"chhena_kheeri",
+"kakinada_khaja",
+"imarti",
+"aloo_shimla_mirch"
+],
+"confidence": 0.9775055050849915
+},
+{
+"image": "jalebi/f8b7967fda.jpg",
+"true": "jalebi",
+"top5": [
+"jalebi",
+"imarti",
+"daal_baati_churma",
+"rabri",
+"sheer_korma"
+],
+"confidence": 0.9703603386878967
+},
+{
+"image": "kachori/2ebbaa7baa.jpg",
+"true": "kachori",
+"top5": [
+"kachori",
+"daal_puri",
+"malapua",
+"kajjikaya",
+"bhatura"
+],
+"confidence": 0.553900420665741
+},
+{
+"image": "kachori/3c7a9f5243.jpg",
+"true": "kachori",
+"top5": [
+"kachori",
+"daal_puri",
+"aloo_tikki",
+"dharwad_pedha",
+"palak_paneer"
+],
+"confidence": 0.9965144991874695
+},
+{
+"image": "kachori/0c94df292a.jpg",
+"true": "kachori",
+"top5": [
+"aloo_tikki",
+"daal_puri",
+"shrikhand",
+"makki_di_roti_sarson_da_saag",
+"basundi"
+],
+"confidence": 0.8886646032333374
+},
+{
+"image": "kachori/11ed9a902a.jpg",
+"true": "kachori",
+"top5": [
+"kachori",
+"daal_puri",
+"litti_chokha",
+"qubani_ka_meetha",
+"bandar_laddu"
+],
+"confidence": 0.9709566235542297
+},
+{
+"image": "kachori/8f3d41958d.jpg",
+"true": "kachori",
+"top5": [
+"kachori",
+"daal_puri",
+"bhatura",
+"butter_chicken",
+"aloo_tikki"
+],
+"confidence": 0.6153841018676758
+},
+{
+"image": "kadai_paneer/26f7611f16.jpg",
+"true": "kadai_paneer",
+"top5": [
+"kadai_paneer",
+"paneer_butter_masala",
+"chicken_tikka_masala",
+"palak_paneer",
+"karela_bharta"
+],
+"confidence": 0.965218186378479
+},
+{
+"image": "kadai_paneer/2e89a3158d.jpg",
+"true": "kadai_paneer",
+"top5": [
+"kadai_paneer",
+"aloo_shimla_mirch",
+"navrattan_korma",
+"gulab_jamun",
+"imarti"
+],
+"confidence": 0.9923685193061829
+},
+{
+"image": "kadai_paneer/04b14272e1.jpg",
+"true": "kadai_paneer",
+"top5": [
+"kadai_paneer",
+"aloo_shimla_mirch",
+"aloo_matar",
+"litti_chokha",
+"navrattan_korma"
+],
+"confidence": 0.9622009992599487
+},
+{
+"image": "kadai_paneer/18f788bacc.jpg",
+"true": "kadai_paneer",
+"top5": [
+"kadai_paneer",
+"aloo_shimla_mirch",
+"dum_aloo",
+"aloo_gobi",
+"double_ka_meetha"
+],
+"confidence": 0.9069206714630127
+},
+{
+"image": "kadai_paneer/8a216b0dfc.jpg",
+"true": "kadai_paneer",
+"top5": [
+"kadai_paneer",
+"aloo_shimla_mirch",
+"paneer_butter_masala",
+"maach_jhol",
+"palak_paneer"
+],
+"confidence": 0.937960147857666
+},
+{
+"image": "kadhi_pakoda/1ca9f71b09.jpg",
+"true": "kadhi_pakoda",
+"top5": [
+"kadhi_pakoda",
+"chicken_razala",
+"aloo_shimla_mirch",
+"bhindi_masala",
+"bhatura"
+],
+"confidence": 0.4734979569911957
+},
+{
+"image": "kadhi_pakoda/28ee952dfc.jpg",
+"true": "kadhi_pakoda",
+"top5": [
+"kadhi_pakoda",
+"navrattan_korma",
+"chicken_razala",
+"chak_hao_kheer",
+"phirni"
+],
+"confidence": 0.9125169515609741
+},
+{
+"image": "kadhi_pakoda/00ed35e838.jpg",
+"true": "kadhi_pakoda",
+"top5": [
+"kadhi_pakoda",
+"chana_masala",
+"phirni",
+"basundi",
+"chhena_kheeri"
+],
+"confidence": 0.883550226688385
+},
+{
+"image": "kadhi_pakoda/0e98a806f4.jpg",
+"true": "kadhi_pakoda",
+"top5": [
+"kadhi_pakoda",
+"phirni",
+"paneer_butter_masala",
+"dal_tadka",
+"rabri"
+],
+"confidence": 0.7914273738861084
+},
+{
+"image": "kadhi_pakoda/84faf10e16.jpg",
+"true": "kadhi_pakoda",
+"top5": [
+"kadhi_pakoda",
+"ras_malai",
+"dum_aloo",
+"navrattan_korma",
+"dal_tadka"
+],
+"confidence": 0.9662048816680908
+},
+{
+"image": "kajjikaya/1f09ecf262.jpg",
+"true": "kajjikaya",
+"top5": [
+"kajjikaya",
+"malapua",
+"sandesh",
+"ghevar",
+"kakinada_khaja"
+],
+"confidence": 0.9754793047904968
+},
+{
+"image": "kajjikaya/2c06e2dcbd.jpg",
+"true": "kajjikaya",
+"top5": [
+"cham_cham",
+"bandar_laddu",
+"dharwad_pedha",
+"kakinada_khaja",
+"pootharekulu"
+],
+"confidence": 0.8969110250473022
+},
+{
+"image": "kajjikaya/0a33876a73.jpg",
+"true": "kajjikaya",
+"top5": [
+"kajjikaya",
+"shankarpali",
+"gulab_jamun",
+"gajar_ka_halwa",
+"lyangcha"
+],
+"confidence": 0.9826812148094177
+},
+{
+"image": "kajjikaya/0e25a4f3ac.jpg",
+"true": "kajjikaya",
+"top5": [
+"kajjikaya",
+"pithe",
+"malapua",
+"ghevar",
+"bandar_laddu"
+],
+"confidence": 0.9733737707138062
+},
+{
+"image": "kajjikaya/7cae18f93c.jpg",
+"true": "kajjikaya",
+"top5": [
+"kajjikaya",
+"sandesh",
+"shankarpali",
+"malapua",
+"ghevar"
+],
+"confidence": 0.9847205877304077
+},
+{
+"image": "kakinada_khaja/2cc3a9ab2f.jpg",
+"true": "kakinada_khaja",
+"top5": [
+"kakinada_khaja",
+"gavvalu",
+"karela_bharta",
+"aloo_shimla_mirch",
+"jalebi"
+],
+"confidence": 0.96455317735672
+},
+{
+"image": "kakinada_khaja/2e2f8394d6.jpg",
+"true": "kakinada_khaja",
+"top5": [
+"kakinada_khaja",
+"ledikeni",
+"navrattan_korma",
+"chhena_kheeri",
+"sandesh"
+],
+"confidence": 0.9799903035163879
+},
+{
+"image": "kakinada_khaja/07ab20b265.jpg",
+"true": "kakinada_khaja",
+"top5": [
+"kakinada_khaja",
+"karela_bharta",
+"cham_cham",
+"ledikeni",
+"dharwad_pedha"
+],
+"confidence": 0.9853185415267944
+},
+{
+"image": "kakinada_khaja/10bd82434e.jpg",
+"true": "kakinada_khaja",
+"top5": [
+"kakinada_khaja",
+"shankarpali",
+"ledikeni",
+"aloo_shimla_mirch",
+"kachori"
+],
+"confidence": 0.9870908260345459
+},
+{
+"image": "kakinada_khaja/6d1eefd402.jpg",
+"true": "kakinada_khaja",
+"top5": [
+"kakinada_khaja",
+"jalebi",
+"shrikhand",
+"chhena_kheeri",
+"aloo_shimla_mirch"
+],
+"confidence": 0.9629021286964417
+},
+{
+"image": "kalakand/1f065f6f82.jpg",
+"true": "kalakand",
+"top5": [
+"sheera",
+"kalakand",
+"double_ka_meetha",
+"phirni",
+"mysore_pak"
+],
+"confidence": 0.8580508232116699
+},
+{
+"image": "kalakand/1fcc909594.jpg",
+"true": "kalakand",
+"top5": [
+"kalakand",
+"doodhpak",
+"misi_roti",
+"sheera",
+"ghevar"
+],
+"confidence": 0.9826781153678894
+},
+{
+"image": "kalakand/0a65c3c8d9.jpg",
+"true": "kalakand",
+"top5": [
+"sohan_papdi",
+"kalakand",
+"sandesh",
+"mysore_pak",
+"ras_malai"
+],
+"confidence": 0.3387487530708313
+},
+{
+"image": "kalakand/0c6c94660d.jpg",
+"true": "kalakand",
+"top5": [
+"kalakand",
+"rabri",
+"sandesh",
+"chicken_tikka_masala",
+"sheera"
+],
+"confidence": 0.9954149723052979
+},
+{
+"image": "kalakand/8d9b69ad1a.jpg",
+"true": "kalakand",
+"top5": [
+"kalakand",
+"doodhpak",
+"sohan_papdi",
+"sandesh",
+"chicken_tikka_masala"
+],
+"confidence": 0.9733713865280151
+},
+{
+"image": "karela_bharta/2add6fdfe6.jpg",
+"true": "karela_bharta",
+"top5": [
+"karela_bharta",
+"sohan_halwa",
+"maach_jhol",
+"palak_paneer",
+"kofta"
+],
+"confidence": 0.19464197754859924
+},
+{
+"image": "karela_bharta/2c043956de.jpg",
+"true": "karela_bharta",
+"top5": [
+"karela_bharta",
+"lyangcha",
+"kofta",
+"aloo_tikki",
+"gajar_ka_halwa"
+],
+"confidence": 0.8499274253845215
+},
+{
+"image": "karela_bharta/04d5ccee46.jpg",
+"true": "karela_bharta",
+"top5": [
+"karela_bharta",
+"gajar_ka_halwa",
+"aloo_matar",
+"aloo_shimla_mirch",
+"double_ka_meetha"
+],
+"confidence": 0.9599488377571106
+},
+{
+"image": "karela_bharta/1d8d83e71d.jpg",
+"true": "karela_bharta",
+"top5": [
+"karela_bharta",
+"aloo_shimla_mirch",
+"bhindi_masala",
+"maach_jhol",
+"chak_hao_kheer"
+],
+"confidence": 0.8819444179534912
+},
+{
+"image": "karela_bharta/81bd77cea1.jpg",
+"true": "karela_bharta",
+"top5": [
+"karela_bharta",
+"gajar_ka_halwa",
+"double_ka_meetha",
+"aloo_shimla_mirch",
+"aloo_matar"
+],
+"confidence": 0.953741192817688
+},
+{
+"image": "kofta/3b9c1d7734.jpg",
+"true": "kofta",
+"top5": [
+"kofta",
+"chicken_tikka",
+"rabri",
+"sandesh",
+"kadai_paneer"
+],
+"confidence": 0.9769606590270996
+},
+{
+"image": "kofta/40ae815526.jpg",
+"true": "kofta",
+"top5": [
+"kofta",
+"dum_aloo",
+"dal_makhani",
+"chicken_tikka_masala",
+"pithe"
+],
+"confidence": 0.9642865061759949
+},
+{
+"image": "kofta/05b8677e14.jpg",
+"true": "kofta",
+"top5": [
+"kofta",
+"gulab_jamun",
+"dal_makhani",
+"navrattan_korma",
+"sheera"
+],
+"confidence": 0.9852761626243591
+},
+{
+"image": "kofta/1e7932a5f8.jpg",
+"true": "kofta",
+"top5": [
+"chhena_kheeri",
+"qubani_ka_meetha",
+"kadhi_pakoda",
+"ras_malai",
+"palak_paneer"
+],
+"confidence": 0.30298423767089844
+},
+{
+"image": "kofta/8a818620c3.jpg",
+"true": "kofta",
+"top5": [
+"kofta",
+"karela_bharta",
+"anarsa",
+"dal_makhani",
+"gulab_jamun"
+],
+"confidence": 0.9893173575401306
+},
+{
+"image": "kuzhi_paniyaram/2fb4fd0770.jpg",
+"true": "kuzhi_paniyaram",
+"top5": [
+"kuzhi_paniyaram",
+"rasgulla",
+"aloo_tikki",
+"ras_malai",
+"litti_chokha"
+],
+"confidence": 0.9653743505477905
+},
+{
+"image": "kuzhi_paniyaram/3a6c41aa6a.jpg",
+"true": "kuzhi_paniyaram",
+"top5": [
+"kuzhi_paniyaram",
+"dum_aloo",
+"shrikhand",
+"litti_chokha",
+"poornalu"
+],
+"confidence": 0.387600839138031
+},
+{
+"image": "kuzhi_paniyaram/01dbccf36f.jpg",
+"true": "kuzhi_paniyaram",
+"top5": [
+"kuzhi_paniyaram",
+"litti_chokha",
+"dum_aloo",
+"paneer_butter_masala",
+"butter_chicken"
+],
+"confidence": 0.9835615754127502
+},
+{
+"image": "kuzhi_paniyaram/14b8e26653.jpg",
+"true": "kuzhi_paniyaram",
+"top5": [
+"kuzhi_paniyaram",
+"dum_aloo",
+"malapua",
+"unni_appam",
+"misti_doi"
+],
+"confidence": 0.9871736764907837
+},
+{
+"image": "kuzhi_paniyaram/8b336dc90e.jpg",
+"true": "kuzhi_paniyaram",
+"top5": [
+"kuzhi_paniyaram",
+"kofta",
+"dum_aloo",
+"unni_appam",
+"basundi"
+],
+"confidence": 0.1996283084154129
+},
+{
+"image": "lassi/29cd3bd536.jpg",
+"true": "lassi",
+"top5": [
+"lassi",
+"phirni",
+"rabri",
+"chak_hao_kheer",
+"chhena_kheeri"
+],
+"confidence": 0.9941756725311279
+},
+{
+"image": "lassi/2f66e6aa02.jpg",
+"true": "lassi",
+"top5": [
+"lassi",
+"shrikhand",
+"dal_tadka",
+"naan",
+"chhena_kheeri"
+],
+"confidence": 0.9863676428794861
+},
+{
+"image": "lassi/050de24659.jpg",
+"true": "lassi",
+"top5": [
+"lassi",
+"chhena_kheeri",
+"shrikhand",
+"dal_tadka",
+"phirni"
+],
+"confidence": 0.9365847110748291
+},
+{
+"image": "lassi/11cfad4389.jpg",
+"true": "lassi",
+"top5": [
+"lassi",
+"cham_cham",
+"ledikeni",
+"misti_doi",
+"bhatura"
+],
+"confidence": 0.9917627573013306
+},
+{
+"image": "lassi/6c7dd182f3.jpg",
+"true": "lassi",
+"top5": [
+"lassi",
+"rabri",
+"chhena_kheeri",
+"bhatura",
+"jalebi"
+],
+"confidence": 0.9921523928642273
+},
+{
+"image": "ledikeni/27bff9e77c.jpg",
+"true": "ledikeni",
+"top5": [
+"ledikeni",
+"lyangcha",
+"cham_cham",
+"bandar_laddu",
+"adhirasam"
+],
+"confidence": 0.398798406124115
+},
+{
+"image": "ledikeni/2a41f183e5.jpg",
+"true": "ledikeni",
+"top5": [
+"sandesh",
+"kakinada_khaja",
+"shrikhand",
+"kajjikaya",
+"cham_cham"
+],
+"confidence": 0.7446383833885193
+},
+{
+"image": "ledikeni/057763e764.jpg",
+"true": "ledikeni",
+"top5": [
+"ledikeni",
+"gulab_jamun",
+"lyangcha",
+"basundi",
+"lassi"
+],
+"confidence": 0.9915783405303955
+},
+{
+"image": "ledikeni/17a2851e1a.jpg",
+"true": "ledikeni",
+"top5": [
+"gulab_jamun",
+"ledikeni",
+"qubani_ka_meetha",
+"unni_appam",
+"rasgulla"
+],
+"confidence": 0.9894323348999023
+},
+{
+"image": "ledikeni/7357794aa9.jpg",
+"true": "ledikeni",
+"top5": [
+"ledikeni",
+"gulab_jamun",
+"misti_doi",
+"kachori",
+"butter_chicken"
+],
+"confidence": 0.9958755373954773
+},
+{
+"image": "litti_chokha/1f9dfc1881.jpg",
+"true": "litti_chokha",
+"top5": [
+"litti_chokha",
+"karela_bharta",
+"navrattan_korma",
+"bhindi_masala",
+"aloo_matar"
+],
+"confidence": 0.9949854612350464
+},
+{
+"image": "litti_chokha/21d8403677.jpg",
+"true": "litti_chokha",
+"top5": [
+"litti_chokha",
+"daal_baati_churma",
+"karela_bharta",
+"basundi",
+"makki_di_roti_sarson_da_saag"
+],
+"confidence": 0.9897582530975342
+},
+{
+"image": "litti_chokha/04c4fbc0b2.jpg",
+"true": "litti_chokha",
+"top5": [
+"litti_chokha",
+"kachori",
+"daal_baati_churma",
+"double_ka_meetha",
+"navrattan_korma"
+],
+"confidence": 0.7018193602561951
+},
+{
+"image": "litti_chokha/0e7caf0984.jpg",
+"true": "litti_chokha",
+"top5": [
+"litti_chokha",
+"daal_baati_churma",
+"karela_bharta",
+"unni_appam",
+"rabri"
+],
+"confidence": 0.9654354453086853
+},
+{
+"image": "litti_chokha/7d73f9dcd2.jpg",
+"true": "litti_chokha",
+"top5": [
+"litti_chokha",
+"poornalu",
+"misi_roti",
+"kuzhi_paniyaram",
+"dum_aloo"
+],
+"confidence": 0.658539354801178
+},
+{
+"image": "lyangcha/369a441bef.jpg",
+"true": "lyangcha",
+"top5": [
+"lyangcha",
+"ledikeni",
+"kofta",
+"pootharekulu",
+"doodhpak"
+],
+"confidence": 0.8463851809501648
+},
+{
+"image": "lyangcha/3d72090893.jpg",
+"true": "lyangcha",
+"top5": [
+"lyangcha",
+"ledikeni",
+"karela_bharta",
+"cham_cham",
+"pootharekulu"
+],
+"confidence": 0.9916227459907532
+},
+{
+"image": "lyangcha/03cc97db4e.jpg",
+"true": "lyangcha",
+"top5": [
+"lyangcha",
+"ledikeni",
+"unni_appam",
+"malapua",
+"sheera"
+],
+"confidence": 0.8351476788520813
+},
+{
+"image": "lyangcha/199cdc35f9.jpg",
+"true": "lyangcha",
+"top5": [
+"lyangcha",
+"cham_cham",
+"rabri",
+"anarsa",
+"bhatura"
+],
+"confidence": 0.9546200037002563
+},
+{
+"image": "lyangcha/8acaf45139.jpg",
+"true": "lyangcha",
+"top5": [
+"lyangcha",
+"ledikeni",
+"gulab_jamun",
+"qubani_ka_meetha",
+"bhatura"
+],
+"confidence": 0.6600545644760132
+},
+{
+"image": "maach_jhol/1bdc77b1ca.jpg",
+"true": "maach_jhol",
+"top5": [
+"maach_jhol",
+"aloo_methi",
+"butter_chicken",
+"aloo_matar",
+"aloo_gobi"
+],
+"confidence": 0.9196125268936157
+},
+{
+"image": "maach_jhol/20c2a51c1e.jpg",
+"true": "maach_jhol",
+"top5": [
+"maach_jhol",
+"aloo_matar",
+"malapua",
+"butter_chicken",
+"aloo_methi"
+],
+"confidence": 0.9680003523826599
+},
+{
+"image": "maach_jhol/03f6179a79.jpg",
+"true": "maach_jhol",
+"top5": [
+"maach_jhol",
+"chak_hao_kheer",
+"double_ka_meetha",
+"gulab_jamun",
+"karela_bharta"
+],
+"confidence": 0.7344908714294434
+},
+{
+"image": "maach_jhol/0d2dd9fe0c.jpg",
+"true": "maach_jhol",
+"top5": [
+"maach_jhol",
+"chak_hao_kheer",
+"dal_tadka",
+"karela_bharta",
+"chicken_razala"
+],
+"confidence": 0.9904864430427551
+},
+{
+"image": "maach_jhol/6cdcda7b77.jpg",
+"true": "maach_jhol",
+"top5": [
+"maach_jhol",
+"karela_bharta",
+"butter_chicken",
+"malapua",
+"aloo_matar"
+],
+"confidence": 0.964979887008667
+},
+{
+"image": "makki_di_roti_sarson_da_saag/2f50fb37a3.jpg",
+"true": "makki_di_roti_sarson_da_saag",
+"top5": [
+"makki_di_roti_sarson_da_saag",
+"misi_roti",
+"chapati",
+"bhindi_masala",
+"litti_chokha"
+],
+"confidence": 0.85845547914505
+},
+{
+"image": "makki_di_roti_sarson_da_saag/30c7edd006.jpg",
+"true": "makki_di_roti_sarson_da_saag",
+"top5": [
+"makki_di_roti_sarson_da_saag",
+"litti_chokha",
+"misi_roti",
+"daal_puri",
+"bhindi_masala"
+],
+"confidence": 0.9492191076278687
+},
+{
+"image": "makki_di_roti_sarson_da_saag/05ba3da592.jpg",
+"true": "makki_di_roti_sarson_da_saag",
+"top5": [
+"makki_di_roti_sarson_da_saag",
+"chapati",
+"palak_paneer",
+"misi_roti",
+"daal_baati_churma"
+],
+"confidence": 0.9642733335494995
+},
+{
+"image": "makki_di_roti_sarson_da_saag/16ffa15823.jpg",
+"true": "makki_di_roti_sarson_da_saag",
+"top5": [
+"makki_di_roti_sarson_da_saag",
+"misi_roti",
+"aloo_methi",
+"litti_chokha",
+"palak_paneer"
+],
+"confidence": 0.9580705761909485
+},
+{
+"image": "makki_di_roti_sarson_da_saag/6b9efb70cb.jpg",
+"true": "makki_di_roti_sarson_da_saag",
+"top5": [
+"palak_paneer",
+"makki_di_roti_sarson_da_saag",
+"dal_tadka",
+"karela_bharta",
+"dal_makhani"
+],
+"confidence": 0.6755657196044922
+},
+{
+"image": "malapua/3fa2e51481.jpg",
+"true": "malapua",
+"top5": [
+"malapua",
+"aloo_shimla_mirch",
+"pithe",
+"ghevar",
+"aloo_matar"
+],
+"confidence": 0.9887673258781433
+},
+{
+"image": "malapua/4a55d3bf26.jpg",
+"true": "malapua",
+"top5": [
+"malapua",
+"pithe",
+"poornalu",
+"aloo_shimla_mirch",
+"double_ka_meetha"
+],
+"confidence": 0.9647383093833923
+},
+{
+"image": "malapua/0ec884b8df.jpg",
+"true": "malapua",
+"top5": [
+"malapua",
+"chhena_kheeri",
+"jalebi",
+"double_ka_meetha",
+"kakinada_khaja"
+],
+"confidence": 0.8456973433494568
+},
+{
+"image": "malapua/210fbff969.jpg",
+"true": "malapua",
+"top5": [
+"malapua",
+"makki_di_roti_sarson_da_saag",
+"ariselu",
+"rabri",
+"jalebi"
+],
+"confidence": 0.9946850538253784
+},
+{
+"image": "malapua/8e79be15f3.jpg",
+"true": "malapua",
+"top5": [
+"malapua",
+"pithe",
+"pootharekulu",
+"double_ka_meetha",
+"kadhi_pakoda"
+],
+"confidence": 0.9805238246917725
+},
+{
+"image": "misi_roti/3c517881e2.jpg",
+"true": "misi_roti",
+"top5": [
+"naan",
+"misi_roti",
+"sohan_papdi",
+"paneer_butter_masala",
+"kadai_paneer"
+],
+"confidence": 0.9025765657424927
+},
+{
+"image": "misi_roti/3f402f6a10.jpg",
+"true": "misi_roti",
+"top5": [
+"misi_roti",
+"makki_di_roti_sarson_da_saag",
+"naan",
+"daal_puri",
+"sheera"
+],
+"confidence": 0.9855716228485107
+},
+{
+"image": "misi_roti/0e99951656.jpg",
+"true": "misi_roti",
+"top5": [
+"misi_roti",
+"chapati",
+"sohan_papdi",
+"pithe",
+"butter_chicken"
+],
+"confidence": 0.645577073097229
+},
+{
+"image": "misi_roti/1c1d43cdff.jpg",
+"true": "misi_roti",
+"top5": [
+"misi_roti",
+"makki_di_roti_sarson_da_saag",
+"aloo_tikki",
+"daal_puri",
+"butter_chicken"
+],
+"confidence": 0.9833547472953796
+},
+{
+"image": "misi_roti/8c7dfea30e.jpg",
+"true": "misi_roti",
+"top5": [
+"misi_roti",
+"naan",
+"dal_tadka",
+"sutar_feni",
+"malapua"
+],
+"confidence": 0.8985729217529297
+},
+{
+"image": "misti_doi/42c3a1669c.jpg",
+"true": "misti_doi",
+"top5": [
+"misti_doi",
+"phirni",
+"rabri",
+"ledikeni",
+"lassi"
+],
+"confidence": 0.8646093606948853
+},
+{
+"image": "misti_doi/4de6c798ac.jpg",
+"true": "misti_doi",
+"top5": [
+"misti_doi",
+"basundi",
+"lassi",
+"doodhpak",
+"misi_roti"
+],
+"confidence": 0.49341514706611633
+},
+{
+"image": "misti_doi/09ac5e1bfa.jpg",
+"true": "misti_doi",
+"top5": [
+"rabri",
+"basundi",
+"phirni",
+"sheer_korma",
+"misti_doi"
+],
+"confidence": 0.5015743970870972
+},
+{
+"image": "misti_doi/1cfec0c132.jpg",
+"true": "misti_doi",
+"top5": [
+"misti_doi",
+"ras_malai",
+"dharwad_pedha",
+"ledikeni",
+"basundi"
+],
+"confidence": 0.990828275680542
+},
+{
+"image": "misti_doi/84d7393309.jpg",
+"true": "misti_doi",
+"top5": [
+"phirni",
+"misti_doi",
+"rabri",
+"basundi",
+"chapati"
+],
+"confidence": 0.4726257622241974
+},
+{
+"image": "modak/2ef8173f6c.jpg",
+"true": "modak",
+"top5": [
+"modak",
+"sheer_korma",
+"rabri",
+"sohan_halwa",
+"butter_chicken"
+],
+"confidence": 0.9858124256134033
+},
+{
+"image": "modak/3eeca5f596.jpg",
+"true": "modak",
+"top5": [
+"modak",
+"imarti",
+"gavvalu",
+"poornalu",
+"shankarpali"
+],
+"confidence": 0.9831026196479797
+},
+{
+"image": "modak/06aff48203.jpg",
+"true": "modak",
+"top5": [
+"modak",
+"imarti",
+"sheera",
+"gavvalu",
+"sandesh"
+],
+"confidence": 0.969448983669281
+},
+{
+"image": "modak/1adc11b705.jpg",
+"true": "modak",
+"top5": [
+"modak",
+"imarti",
+"rasgulla",
+"sheer_korma",
+"sohan_halwa"
+],
+"confidence": 0.9849980473518372
+},
+{
+"image": "modak/8cf230c635.jpg",
+"true": "modak",
+"top5": [
+"modak",
+"imarti",
+"sandesh",
+"sheera",
+"gavvalu"
+],
+"confidence": 0.975426197052002
+},
+{
+"image": "mysore_pak/2f23a5135e.jpg",
+"true": "mysore_pak",
+"top5": [
+"mysore_pak",
+"basundi",
+"poha",
+"rabri",
+"sohan_halwa"
+],
+"confidence": 0.9840856790542603
+},
+{
+"image": "mysore_pak/3b0793772e.jpg",
+"true": "mysore_pak",
+"top5": [
+"mysore_pak",
+"sohan_halwa",
+"sheera",
+"gulab_jamun",
+"dal_tadka"
+],
+"confidence": 0.9329389333724976
+},
+{
+"image": "mysore_pak/02d716c56c.jpg",
+"true": "mysore_pak",
+"top5": [
+"mysore_pak",
+"sheera",
+"qubani_ka_meetha",
+"bhatura",
+"sohan_papdi"
+],
+"confidence": 0.9736462235450745
+},
+{
+"image": "mysore_pak/0ff36ab4a6.jpg",
+"true": "mysore_pak",
+"top5": [
+"mysore_pak",
+"boondi",
+"aloo_shimla_mirch",
+"sohan_papdi",
+"basundi"
+],
+"confidence": 0.9930664300918579
+},
+{
+"image": "mysore_pak/8c4fc1ac21.jpg",
+"true": "mysore_pak",
+"top5": [
+"mysore_pak",
+"imarti",
+"chak_hao_kheer",
+"aloo_methi",
+"poha"
+],
+"confidence": 0.985819935798645
+},
+{
+"image": "naan/1dc7baaf5c.jpg",
+"true": "naan",
+"top5": [
+"naan",
+"paneer_butter_masala",
+"gulab_jamun",
+"sheer_korma",
+"dal_makhani"
+],
+"confidence": 0.9836122393608093
+},
+{
+"image": "naan/2c6a595231.jpg",
+"true": "naan",
+"top5": [
+"naan",
+"chapati",
+"dal_makhani",
+"aloo_shimla_mirch",
+"karela_bharta"
+],
+"confidence": 0.9009766578674316
+},
+{
+"image": "naan/07b8b992f2.jpg",
+"true": "naan",
+"top5": [
+"naan",
+"malapua",
+"paneer_butter_masala",
+"daal_puri",
+"shankarpali"
+],
+"confidence": 0.9873033165931702
+},
+{
+"image": "naan/0e188c151b.jpg",
+"true": "naan",
+"top5": [
+"naan",
+"aloo_tikki",
+"misi_roti",
+"ras_malai",
+"sheer_korma"
+],
+"confidence": 0.9891024827957153
+},
+{
+"image": "naan/6ac2aad044.jpg",
+"true": "naan",
+"top5": [
+"naan",
+"paneer_butter_masala",
+"rabri",
+"misi_roti",
+"litti_chokha"
+],
+"confidence": 0.9916540384292603
+},
+{
+"image": "navrattan_korma/3b2a0f445f.jpg",
+"true": "navrattan_korma",
+"top5": [
+"navrattan_korma",
+"double_ka_meetha",
+"aloo_matar",
+"sheer_korma",
+"chicken_razala"
+],
+"confidence": 0.9843578338623047
+},
+{
+"image": "navrattan_korma/47f1c34a17.jpg",
+"true": "navrattan_korma",
+"top5": [
+"navrattan_korma",
+"double_ka_meetha",
+"aloo_matar",
+"sohan_halwa",
+"chhena_kheeri"
+],
+"confidence": 0.9580357670783997
+},
+{
+"image": "navrattan_korma/05cca1406b.jpg",
+"true": "navrattan_korma",
+"top5": [
+"navrattan_korma",
+"double_ka_meetha",
+"chhena_kheeri",
+"aloo_gobi",
+"sheera"
+],
+"confidence": 0.9797115921974182
+},
+{
+"image": "navrattan_korma/14f41c5e97.jpg",
+"true": "navrattan_korma",
+"top5": [
+"aloo_matar",
+"navrattan_korma",
+"kadai_paneer",
+"boondi",
+"litti_chokha"
+],
+"confidence": 0.5139986276626587
+},
+{
+"image": "navrattan_korma/80b4ac15b4.jpg",
+"true": "navrattan_korma",
+"top5": [
+"navrattan_korma",
+"aloo_shimla_mirch",
+"sheer_korma",
+"sohan_halwa",
+"double_ka_meetha"
+],
+"confidence": 0.8441131114959717
+},
+{
+"image": "palak_paneer/1c7db700dd.jpg",
+"true": "palak_paneer",
+"top5": [
+"palak_paneer",
+"karela_bharta",
+"makki_di_roti_sarson_da_saag",
+"maach_jhol",
+"rabri"
+],
+"confidence": 0.9925901889801025
+},
+{
+"image": "palak_paneer/21cab3ef44.jpg",
+"true": "palak_paneer",
+"top5": [
+"palak_paneer",
+"paneer_butter_masala",
+"chhena_kheeri",
+"rabri",
+"makki_di_roti_sarson_da_saag"
+],
+"confidence": 0.9971888661384583
+},
+{
+"image": "palak_paneer/01ba86f373.jpg",
+"true": "palak_paneer",
+"top5": [
+"palak_paneer",
+"daal_baati_churma",
+"kadai_paneer",
+"dal_tadka",
+"makki_di_roti_sarson_da_saag"
+],
+"confidence": 0.9755825400352478
+},
+{
+"image": "palak_paneer/10e3274b7f.jpg",
+"true": "palak_paneer",
+"top5": [
+"palak_paneer",
+"kadai_paneer",
+"paneer_butter_masala",
+"makki_di_roti_sarson_da_saag",
+"chapati"
+],
+"confidence": 0.974719762802124
+},
+{
+"image": "palak_paneer/6ee5b36176.jpg",
+"true": "palak_paneer",
+"top5": [
+"palak_paneer",
+"karela_bharta",
+"kadai_paneer",
+"aloo_methi",
+"chicken_tikka_masala"
+],
+"confidence": 0.9871026873588562
+},
+{
+"image": "paneer_butter_masala/23a4396b37.jpg",
+"true": "paneer_butter_masala",
+"top5": [
+"paneer_butter_masala",
+"kadai_paneer",
+"daal_puri",
+"chapati",
+"daal_baati_churma"
+],
+"confidence": 0.8630834817886353
+},
+{
+"image": "paneer_butter_masala/28f881b27f.jpg",
+"true": "paneer_butter_masala",
+"top5": [
+"paneer_butter_masala",
+"butter_chicken",
+"litti_chokha",
+"kadai_paneer",
+"palak_paneer"
+],
+"confidence": 0.9913510084152222
+},
+{
+"image": "paneer_butter_masala/05f108bc61.jpg",
+"true": "paneer_butter_masala",
+"top5": [
+"paneer_butter_masala",
+"navrattan_korma",
+"palak_paneer",
+"butter_chicken",
+"dal_makhani"
+],
+"confidence": 0.7894372940063477
+},
+{
+"image": "paneer_butter_masala/0ec373725e.jpg",
+"true": "paneer_butter_masala",
+"top5": [
+"paneer_butter_masala",
+"kadai_paneer",
+"butter_chicken",
+"rabri",
+"palak_paneer"
+],
+"confidence": 0.9938079714775085
+},
+{
+"image": "paneer_butter_masala/8a3a13fec0.jpg",
+"true": "paneer_butter_masala",
+"top5": [
+"paneer_butter_masala",
+"kadai_paneer",
+"palak_paneer",
+"navrattan_korma",
+"dum_aloo"
+],
+"confidence": 0.9800885319709778
+},
+{
+"image": "phirni/28ac9df5a6.jpg",
+"true": "phirni",
+"top5": [
+"phirni",
+"basundi",
+"rabri",
+"ras_malai",
+"chhena_kheeri"
+],
+"confidence": 0.48859167098999023
+},
+{
+"image": "phirni/2ce003e27e.jpg",
+"true": "phirni",
+"top5": [
+"phirni",
+"rabri",
+"dal_tadka",
+"kalakand",
+"doodhpak"
+],
+"confidence": 0.5486101508140564
+},
+{
+"image": "phirni/04f68472f2.jpg",
+"true": "phirni",
+"top5": [
+"basundi",
+"shrikhand",
+"misti_doi",
+"chhena_kheeri",
+"qubani_ka_meetha"
+],
+"confidence": 0.456786185503006
+},
+{
+"image": "phirni/1c90b2be0c.jpg",
+"true": "phirni",
+"top5": [
+"phirni",
+"sheera",
+"lassi",
+"chhena_kheeri",
+"dal_tadka"
+],
+"confidence": 0.9591736793518066
+},
+{
+"image": "phirni/8d6f3b6a3a.jpg",
+"true": "phirni",
+"top5": [
+"phirni",
+"misti_doi",
+"rabri",
+"chak_hao_kheer",
+"aloo_shimla_mirch"
+],
+"confidence": 0.8684995770454407
+},
+{
+"image": "pithe/22f3ebb97b.jpg",
+"true": "pithe",
+"top5": [
+"kajjikaya",
+"sandesh",
+"gajar_ka_halwa",
+"lyangcha",
+"ghevar"
+],
+"confidence": 0.9810887575149536
+},
+{
+"image": "pithe/2ceb8075cc.jpg",
+"true": "pithe",
+"top5": [
+"sheera",
+"pithe",
+"malapua",
+"sandesh",
+"qubani_ka_meetha"
+],
+"confidence": 0.9666078686714172
+},
+{
+"image": "pithe/06df13ef65.jpg",
+"true": "pithe",
+"top5": [
+"pithe",
+"pootharekulu",
+"adhirasam",
+"ariselu",
+"ras_malai"
+],
+"confidence": 0.31835871934890747
+},
+{
+"image": "pithe/0ef0b97946.jpg",
+"true": "pithe",
+"top5": [
+"pithe",
+"kajjikaya",
+"chak_hao_kheer",
+"sandesh",
+"modak"
+],
+"confidence": 0.9440978765487671
+},
+{
+"image": "pithe/7a9807d2f5.jpg",
+"true": "pithe",
+"top5": [
+"kachori",
+"ras_malai",
+"chicken_razala",
+"sheera",
+"dharwad_pedha"
+],
+"confidence": 0.44342613220214844
+},
+{
+"image": "poha/1fda470ebc.jpg",
+"true": "poha",
+"top5": [
+"poha",
+"karela_bharta",
+"boondi",
+"daal_baati_churma",
+"kachori"
+],
+"confidence": 0.9911195635795593
+},
+{
+"image": "poha/3a59c4d7b6.jpg",
+"true": "poha",
+"top5": [
+"poha",
+"aloo_matar",
+"karela_bharta",
+"chapati",
+"palak_paneer"
+],
+"confidence": 0.9351855516433716
+},
+{
+"image": "poha/06a10b3c3b.jpg",
+"true": "poha",
+"top5": [
+"poha",
+"kachori",
+"biryani",
+"aloo_shimla_mirch",
+"doodhpak"
+],
+"confidence": 0.9891188144683838
+},
+{
+"image": "poha/0e639d80b3.jpg",
+"true": "poha",
+"top5": [
+"poha",
+"biryani",
+"karela_bharta",
+"boondi",
+"double_ka_meetha"
+],
+"confidence": 0.9722003936767578
+},
+{
+"image": "poha/8a7a04c719.jpg",
+"true": "poha",
+"top5": [
+"poha",
+"kachori",
+"karela_bharta",
+"basundi",
+"rasgulla"
+],
+"confidence": 0.9896849393844604
+},
+{
+"image": "poornalu/2b767e78ae.jpg",
+"true": "poornalu",
+"top5": [
+"poornalu",
+"kofta",
+"chicken_tikka",
+"dum_aloo",
+"pithe"
+],
+"confidence": 0.9371852874755859
+},
+{
+"image": "poornalu/2c8aa93750.jpg",
+"true": "poornalu",
+"top5": [
+"poornalu",
+"bhatura",
+"bandar_laddu",
+"modak",
+"malapua"
+],
+"confidence": 0.9760484099388123
+},
+{
+"image": "poornalu/06ff781d78.jpg",
+"true": "poornalu",
+"top5": [
+"poornalu",
+"dum_aloo",
+"malapua",
+"kuzhi_paniyaram",
+"ghevar"
+],
+"confidence": 0.9238904118537903
+},
+{
+"image": "poornalu/15e261a091.jpg",
+"true": "poornalu",
+"top5": [
+"poornalu",
+"bhatura",
+"chana_masala",
+"unni_appam",
+"aloo_gobi"
+],
+"confidence": 0.9840918779373169
+},
+{
+"image": "poornalu/7c3d49d79a.jpg",
+"true": "poornalu",
+"top5": [
+"poornalu",
+"unni_appam",
+"bhatura",
+"litti_chokha",
+"bandar_laddu"
+],
+"confidence": 0.8542454242706299
+},
+{
+"image": "pootharekulu/3b718c626d.jpg",
+"true": "pootharekulu",
+"top5": [
+"pootharekulu",
+"mysore_pak",
+"imarti",
+"modak",
+"adhirasam"
+],
+"confidence": 0.991676926612854
+},
+{
+"image": "pootharekulu/42a25c8f41.jpg",
+"true": "pootharekulu",
+"top5": [
+"pootharekulu",
+"chapati",
+"chikki",
+"jalebi",
+"imarti"
+],
+"confidence": 0.994135856628418
+},
+{
+"image": "pootharekulu/04cbf1e4cf.jpg",
+"true": "pootharekulu",
+"top5": [
+"pootharekulu",
+"sohan_halwa",
+"jalebi",
+"lyangcha",
+"imarti"
+],
+"confidence": 0.9874467253684998
+},
+{
+"image": "pootharekulu/13f4d2ff7d.jpg",
+"true": "pootharekulu",
+"top5": [
+"pootharekulu",
+"pithe",
+"sohan_halwa",
+"sohan_papdi",
+"imarti"
+],
+"confidence": 0.9918802380561829
+},
+{
+"image": "pootharekulu/7d77031d73.jpg",
+"true": "pootharekulu",
+"top5": [
+"pootharekulu",
+"pithe",
+"chapati",
+"aloo_shimla_mirch",
+"bhindi_masala"
+],
+"confidence": 0.9909033179283142
+},
+{
+"image": "qubani_ka_meetha/2cf3335f7b.jpg",
+"true": "qubani_ka_meetha",
+"top5": [
+"qubani_ka_meetha",
+"shrikhand",
+"navrattan_korma",
+"double_ka_meetha",
+"sheera"
+],
+"confidence": 0.9550257325172424
+},
+{
+"image": "qubani_ka_meetha/2f3cca7be9.jpg",
+"true": "qubani_ka_meetha",
+"top5": [
+"qubani_ka_meetha",
+"double_ka_meetha",
+"chak_hao_kheer",
+"misti_doi",
+"chikki"
+],
+"confidence": 0.997945249080658
+},
+{
+"image": "qubani_ka_meetha/0ee261f521.jpg",
+"true": "qubani_ka_meetha",
+"top5": [
+"qubani_ka_meetha",
+"gavvalu",
+"unni_appam",
+"karela_bharta",
+"aloo_shimla_mirch"
+],
+"confidence": 0.3002004623413086
+},
+{
+"image": "qubani_ka_meetha/1b3bf2fe71.jpg",
+"true": "qubani_ka_meetha",
+"top5": [
+"qubani_ka_meetha",
+"sheera",
+"chak_hao_kheer",
+"ledikeni",
+"aloo_matar"
+],
+"confidence": 0.9974804520606995
+},
+{
+"image": "qubani_ka_meetha/7d1645add7.jpg",
+"true": "qubani_ka_meetha",
+"top5": [
+"qubani_ka_meetha",
+"double_ka_meetha",
+"chak_hao_kheer",
+"aloo_matar",
+"gajar_ka_halwa"
+],
+"confidence": 0.999038577079773
+},
+{
+"image": "rabri/2f6fb4e307.jpg",
+"true": "rabri",
+"top5": [
+"basundi",
+"phirni",
+"rabri",
+"chhena_kheeri",
+"kalakand"
+],
+"confidence": 0.4371911287307739
+},
+{
+"image": "rabri/37d7c2ca71.jpg",
+"true": "rabri",
+"top5": [
+"rabri",
+"basundi",
+"doodhpak",
+"chhena_kheeri",
+"butter_chicken"
+],
+"confidence": 0.9925980567932129
+},
+{
+"image": "rabri/06b493f201.jpg",
+"true": "rabri",
+"top5": [
+"gulab_jamun",
+"ledikeni",
+"ras_malai",
+"sheer_korma",
+"bandar_laddu"
+],
+"confidence": 0.3140439987182617
+},
+{
+"image": "rabri/1ccb82a079.jpg",
+"true": "rabri",
+"top5": [
+"rabri",
+"chhena_kheeri",
+"butter_chicken",
+"phirni",
+"daal_puri"
+],
+"confidence": 0.9587108492851257
+},
+{
+"image": "rabri/8c2ece11a1.jpg",
+"true": "rabri",
+"top5": [
+"rabri",
+"doodhpak",
+"chhena_kheeri",
+"dal_tadka",
+"basundi"
+],
+"confidence": 0.6955310106277466
+},
+{
+"image": "ras_malai/2ef38d1321.jpg",
+"true": "ras_malai",
+"top5": [
+"ras_malai",
+"rabri",
+"karela_bharta",
+"doodhpak",
+"kadhi_pakoda"
+],
+"confidence": 0.684805691242218
+},
+{
+"image": "ras_malai/32cad18752.jpg",
+"true": "ras_malai",
+"top5": [
+"ras_malai",
+"rabri",
+"kachori",
+"daal_baati_churma",
+"qubani_ka_meetha"
+],
+"confidence": 0.993502676486969
+},
+{
+"image": "ras_malai/0c9f98423c.jpg",
+"true": "ras_malai",
+"top5": [
+"ras_malai",
+"rabri",
+"chicken_tikka_masala",
+"sheera",
+"pithe"
+],
+"confidence": 0.9939888715744019
+},
+{
+"image": "ras_malai/1c978447e4.jpg",
+"true": "ras_malai",
+"top5": [
+"ras_malai",
+"kadhi_pakoda",
+"kalakand",
+"rabri",
+"cham_cham"
+],
+"confidence": 0.9945201277732849
+},
+{
+"image": "ras_malai/7adddbdf8f.jpg",
+"true": "ras_malai",
+"top5": [
+"ras_malai",
+"rabri",
+"misti_doi",
+"unni_appam",
+"kachori"
+],
+"confidence": 0.9879258871078491
+},
+{
+"image": "rasgulla/3ac546bb60.jpg",
+"true": "rasgulla",
+"top5": [
+"rasgulla",
+"chhena_kheeri",
+"dum_aloo",
+"kuzhi_paniyaram",
+"kajjikaya"
+],
+"confidence": 0.9939785003662109
+},
+{
+"image": "rasgulla/3c22b84dd9.jpg",
+"true": "rasgulla",
+"top5": [
+"rasgulla",
+"bandar_laddu",
+"cham_cham",
+"kajjikaya",
+"chicken_tikka_masala"
+],
+"confidence": 0.9805117845535278
+},
+{
+"image": "rasgulla/03c77ada4d.jpg",
+"true": "rasgulla",
+"top5": [
+"rasgulla",
+"bandar_laddu",
+"cham_cham",
+"kajjikaya",
+"chicken_tikka_masala"
+],
+"confidence": 0.9818975329399109
+},
+{
+"image": "rasgulla/15f52d7785.jpg",
+"true": "rasgulla",
+"top5": [
+"rasgulla",
+"chhena_kheeri",
+"gulab_jamun",
+"dal_tadka",
+"kuzhi_paniyaram"
+],
+"confidence": 0.9969390630722046
+},
+{
+"image": "rasgulla/81be6155a9.jpg",
+"true": "rasgulla",
+"top5": [
+"rasgulla",
+"misti_doi",
+"dharwad_pedha",
+"phirni",
+"kachori"
+],
+"confidence": 0.9674543738365173
+},
+{
+"image": "sandesh/1dc0a68931.jpg",
+"true": "sandesh",
+"top5": [
+"sandesh",
+"pithe",
+"kakinada_khaja",
+"shrikhand",
+"sohan_halwa"
+],
+"confidence": 0.975238561630249
+},
+{
+"image": "sandesh/24f8abeb1b.jpg",
+"true": "sandesh",
+"top5": [
+"kalakand",
+"mysore_pak",
+"sandesh",
+"misi_roti",
+"sohan_papdi"
+],
+"confidence": 0.3302863836288452
+},
+{
+"image": "sandesh/07cab2b323.jpg",
+"true": "sandesh",
+"top5": [
+"kalakand",
+"sheera",
+"mysore_pak",
+"sohan_papdi",
+"sandesh"
+],
+"confidence": 0.726358950138092
+},
+{
+"image": "sandesh/0f0b55a701.jpg",
+"true": "sandesh",
+"top5": [
+"sandesh",
+"adhirasam",
+"rasgulla",
+"kajjikaya",
+"ras_malai"
+],
+"confidence": 0.9784057140350342
+},
+{
+"image": "sandesh/7da126f76d.jpg",
+"true": "sandesh",
+"top5": [
+"sandesh",
+"kakinada_khaja",
+"sheera",
+"pithe",
+"chapati"
+],
+"confidence": 0.9770170450210571
+},
+{
+"image": "shankarpali/26f3306bbd.jpg",
+"true": "shankarpali",
+"top5": [
+"gavvalu",
+"cham_cham",
+"bhatura",
+"kakinada_khaja",
+"boondi"
+],
+"confidence": 0.80755615234375
+},
+{
+"image": "shankarpali/2ed8e49acf.jpg",
+"true": "shankarpali",
+"top5": [
+"shankarpali",
+"dharwad_pedha",
+"malapua",
+"double_ka_meetha",
+"aloo_gobi"
+],
+"confidence": 0.8927167057991028
+},
+{
+"image": "shankarpali/05c3301430.jpg",
+"true": "shankarpali",
+"top5": [
+"shankarpali",
+"dharwad_pedha",
+"mysore_pak",
+"kakinada_khaja",
+"butter_chicken"
+],
+"confidence": 0.9973485469818115
+},
+{
+"image": "shankarpali/0ca138ab15.jpg",
+"true": "shankarpali",
+"top5": [
+"shankarpali",
+"adhirasam",
+"double_ka_meetha",
+"butter_chicken",
+"kakinada_khaja"
+],
+"confidence": 0.9941855072975159
+},
+{
+"image": "shankarpali/7c080cdfc3.jpg",
+"true": "shankarpali",
+"top5": [
+"shankarpali",
+"malapua",
+"kajjikaya",
+"daal_baati_churma",
+"gulab_jamun"
+],
+"confidence": 0.992100179195404
+},
+{
+"image": "sheer_korma/27fe9072b3.jpg",
+"true": "sheer_korma",
+"top5": [
+"sheer_korma",
+"navrattan_korma",
+"doodhpak",
+"sutar_feni",
+"dal_makhani"
+],
+"confidence": 0.9919256567955017
+},
+{
+"image": "sheer_korma/2ad74c4a5a.jpg",
+"true": "sheer_korma",
+"top5": [
+"sheer_korma",
+"basundi",
+"navrattan_korma",
+"chhena_kheeri",
+"sohan_halwa"
+],
+"confidence": 0.916240930557251
+},
+{
+"image": "sheer_korma/06e4829858.jpg",
+"true": "sheer_korma",
+"top5": [
+"karela_bharta",
+"qubani_ka_meetha",
+"navrattan_korma",
+"aloo_matar",
+"double_ka_meetha"
+],
+"confidence": 0.3753836750984192
+},
+{
+"image": "sheer_korma/0d7c015a6c.jpg",
+"true": "sheer_korma",
+"top5": [
+"sheer_korma",
+"sutar_feni",
+"chhena_kheeri",
+"ras_malai",
+"jalebi"
+],
+"confidence": 0.9795840382575989
+},
+{
+"image": "sheer_korma/7e0367db7c.jpg",
+"true": "sheer_korma",
+"top5": [
+"sheer_korma",
+"chak_hao_kheer",
+"ras_malai",
+"phirni",
+"sutar_feni"
+],
+"confidence": 0.9982196688652039
+},
+{
+"image": "sheera/29a306fa6e.jpg",
+"true": "sheera",
+"top5": [
+"sheera",
+"sohan_halwa",
+"chhena_kheeri",
+"phirni",
+"double_ka_meetha"
+],
+"confidence": 0.994170069694519
+},
+{
+"image": "sheera/34e7c8ab2b.jpg",
+"true": "sheera",
+"top5": [
+"sheera",
+"gajar_ka_halwa",
+"boondi",
+"chhena_kheeri",
+"poha"
+],
+"confidence": 0.9947604537010193
+},
+{
+"image": "sheera/02aac1d589.jpg",
+"true": "sheera",
+"top5": [
+"sheera",
+"chhena_kheeri",
+"gavvalu",
+"poha",
+"mysore_pak"
+],
+"confidence": 0.9905953407287598
+},
+{
+"image": "sheera/0e661d4b4d.jpg",
+"true": "sheera",
+"top5": [
+"sheera",
+"chicken_razala",
+"phirni",
+"gajar_ka_halwa",
+"ras_malai"
+],
+"confidence": 0.9800733923912048
+},
+{
+"image": "sheera/70c90efdaa.jpg",
+"true": "sheera",
+"top5": [
+"sheera",
+"bandar_laddu",
+"malapua",
+"cham_cham",
+"kadhi_pakoda"
+],
+"confidence": 0.5248432755470276
+},
+{
+"image": "shrikhand/2d83e108a0.jpg",
+"true": "shrikhand",
+"top5": [
+"shrikhand",
+"ghevar",
+"bandar_laddu",
+"chhena_kheeri",
+"palak_paneer"
+],
+"confidence": 0.6083651185035706
+},
+{
+"image": "shrikhand/37ef80d5ef.jpg",
+"true": "shrikhand",
+"top5": [
+"shrikhand",
+"daal_puri",
+"basundi",
+"kakinada_khaja",
+"kachori"
+],
+"confidence": 0.8060703277587891
+},
+{
+"image": "shrikhand/039dc2d39d.jpg",
+"true": "shrikhand",
+"top5": [
+"shrikhand",
+"phirni",
+"chhena_kheeri",
+"ras_malai",
+"bandar_laddu"
+],
+"confidence": 0.9849713444709778
+},
+{
+"image": "shrikhand/0b96a122cc.jpg",
+"true": "shrikhand",
+"top5": [
+"shrikhand",
+"phirni",
+"makki_di_roti_sarson_da_saag",
+"chak_hao_kheer",
+"sheera"
+],
+"confidence": 0.9874131679534912
+},
+{
+"image": "shrikhand/6e999ed008.jpg",
+"true": "shrikhand",
+"top5": [
+"shrikhand",
+"phirni",
+"ras_malai",
+"qubani_ka_meetha",
+"naan"
+],
+"confidence": 0.9605068564414978
+},
+{
+"image": "sohan_halwa/4df5dc689b.jpg",
+"true": "sohan_halwa",
+"top5": [
+"mysore_pak",
+"sohan_halwa",
+"qubani_ka_meetha",
+"sheera",
+"sandesh"
+],
+"confidence": 0.396682471036911
+},
+{
+"image": "sohan_halwa/52f9dc1ca4.jpg",
+"true": "sohan_halwa",
+"top5": [
+"sohan_halwa",
+"double_ka_meetha",
+"ghevar",
+"chikki",
+"karela_bharta"
+],
+"confidence": 0.8161561489105225
+},
+{
+"image": "sohan_halwa/07b786a167.jpg",
+"true": "sohan_halwa",
+"top5": [
+"sohan_halwa",
+"ariselu",
+"kakinada_khaja",
+"mysore_pak",
+"imarti"
+],
+"confidence": 0.9948363304138184
+},
+{
+"image": "sohan_halwa/1af28f3833.jpg",
+"true": "sohan_halwa",
+"top5": [
+"sohan_halwa",
+"kakinada_khaja",
+"qubani_ka_meetha",
+"aloo_shimla_mirch",
+"navrattan_korma"
+],
+"confidence": 0.9930578470230103
+},
+{
+"image": "sohan_halwa/7d622e4078.jpg",
+"true": "sohan_halwa",
+"top5": [
+"sohan_halwa",
+"kalakand",
+"mysore_pak",
+"ghevar",
+"imarti"
+],
+"confidence": 0.9863920211791992
+},
+{
+"image": "sohan_papdi/382cf4fd7d.jpg",
+"true": "sohan_papdi",
+"top5": [
+"sohan_papdi",
+"sutar_feni",
+"sohan_halwa",
+"rabri",
+"kalakand"
+],
+"confidence": 0.9243370294570923
+},
+{
+"image": "sohan_papdi/3fec1f519a.jpg",
+"true": "sohan_papdi",
+"top5": [
+"sohan_papdi",
+"sohan_halwa",
+"mysore_pak",
+"ledikeni",
+"chhena_kheeri"
+],
+"confidence": 0.7870039343833923
+},
+{
+"image": "sohan_papdi/0117294577.jpg",
+"true": "sohan_papdi",
+"top5": [
+"sutar_feni",
+"sohan_papdi",
+"ghevar",
+"sohan_halwa",
+"navrattan_korma"
+],
+"confidence": 0.575298547744751
+},
+{
+"image": "sohan_papdi/0f364d587b.jpg",
+"true": "sohan_papdi",
+"top5": [
+"sohan_papdi",
+"sohan_halwa",
+"mysore_pak",
+"sutar_feni",
+"kalakand"
+],
+"confidence": 0.7747520208358765
+},
+{
+"image": "sohan_papdi/83ccccbb44.jpg",
+"true": "sohan_papdi",
+"top5": [
+"sohan_papdi",
+"sutar_feni",
+"mysore_pak",
+"unni_appam",
+"sohan_halwa"
+],
+"confidence": 0.9799796342849731
+},
+{
+"image": "sutar_feni/2c48c95f54.jpg",
+"true": "sutar_feni",
+"top5": [
+"sutar_feni",
+"butter_chicken",
+"sheer_korma",
+"qubani_ka_meetha",
+"sandesh"
+],
+"confidence": 0.9958584904670715
+},
+{
+"image": "sutar_feni/2efe234abb.jpg",
+"true": "sutar_feni",
+"top5": [
+"sutar_feni",
+"kakinada_khaja",
+"butter_chicken",
+"dharwad_pedha",
+"unni_appam"
+],
+"confidence": 0.9892577528953552
+},
+{
+"image": "sutar_feni/09d884b556.jpg",
+"true": "sutar_feni",
+"top5": [
+"sutar_feni",
+"unni_appam",
+"butter_chicken",
+"shrikhand",
+"sheera"
+],
+"confidence": 0.9917073845863342
+},
+{
+"image": "sutar_feni/1b6e9349e2.jpg",
+"true": "sutar_feni",
+"top5": [
+"sutar_feni",
+"shrikhand",
+"unni_appam",
+"bhatura",
+"pootharekulu"
+],
+"confidence": 0.984728217124939
+},
+{
+"image": "sutar_feni/5f76c38072.jpg",
+"true": "sutar_feni",
+"top5": [
+"sutar_feni",
+"sheera",
+"shrikhand",
+"navrattan_korma",
+"gavvalu"
+],
+"confidence": 0.9917457699775696
+},
+{
+"image": "unni_appam/3b9695a7e8.jpg",
+"true": "unni_appam",
+"top5": [
+"unni_appam",
+"ledikeni",
+"pithe",
+"sheera",
+"kadhi_pakoda"
+],
+"confidence": 0.6385001540184021
+},
+{
+"image": "unni_appam/3cd98eb511.jpg",
+"true": "unni_appam",
+"top5": [
+"unni_appam",
+"kuzhi_paniyaram",
+"gulab_jamun",
+"chak_hao_kheer",
+"litti_chokha"
+],
+"confidence": 0.9646726250648499
+},
+{
+"image": "unni_appam/09d6ac553d.jpg",
+"true": "unni_appam",
+"top5": [
+"unni_appam",
+"litti_chokha",
+"chicken_tikka",
+"kuzhi_paniyaram",
+"double_ka_meetha"
+],
+"confidence": 0.9928421974182129
+},
+{
+"image": "unni_appam/1b94e295ec.jpg",
+"true": "unni_appam",
+"top5": [
+"sohan_halwa",
+"unni_appam",
+"kofta",
+"kalakand",
+"gulab_jamun"
+],
+"confidence": 0.44934210181236267
+},
+{
+"image": "unni_appam/7ca88e2d22.jpg",
+"true": "unni_appam",
+"top5": [
+"unni_appam",
+"kuzhi_paniyaram",
+"poornalu",
+"malapua",
+"aloo_gobi"
+],
+"confidence": 0.9908871650695801
+}
+]

@@ -1,0 +1,33 @@
+{
+ "backbone": "dinov2_large",
+ "img_size": 518,
+ "epochs_run": 23,
+ "best_epoch": 18,
+ "val_top1": 0.8700000047683716,
+ "test_top1": 0.8675,
+ "test_top5": 0.9675,
+ "test_images": 400,
+ "temperature": 0.7328908443450928,
+ "ece_before": 0.11824710456654432,
+ "ece_after": 0.04194225590676068,
+ "hours": 4.880996684299575,
+ "gpu": "Tesla T4",
+ "args": {
+  "images": "/kaggle/input",
+  "metadata": "/kaggle/input/datasets/nehaprabhavalkar/indian-food-101/indian_food.csv",
+  "out": "/kaggle/working/run",
+  "backbone": "dinov2_large",
+  "img_size": 518,
+  "epochs": 25,
+  "patience": 5,
+  "batch": 8,
+  "accumulate": 2,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "diet_weight": 0.3,
+  "course_weight": 0.2,
+  "workers": 4,
+  "hours": 6.0,
+  "seed": 42
+ }
+}
